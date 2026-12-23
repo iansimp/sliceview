@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-65QA4ru+bAs+U/fRdu0IeUfRfL7PMDMakAXGOsg/3Qs='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self' https://raw.githubusercontent.com/iansimp/sliceview/46139b557a8aa4e458c1292a67122b27b93c0b7a/; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LMEFiYNegiFN2u9Q9oBPggle37k6QH1lfUppWSmlO7w='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self' https://raw.githubusercontent.com/iansimp/sliceview/46139b557a8aa4e458c1292a67122b27b93c0b7a/; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Sliceview · Dental CBCT</title>
 <style>
 *{box-sizing:border-box}body{color-scheme:dark;background:#0c1116;color:#f3f6f9;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;--dim:#abbac6;--mint:#89e4d5;--line:#2a343e;--slab:#151e26}button,input,select{font:inherit;color:inherit}button,select{border:1px solid #37434e;background:#202b35;padding:8px 13px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:37px}button:hover,select:hover{background:#2a3945}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}button.act{background:var(--mint);color:#0c2427;font-weight:600;border-color:transparent}button.act:hover{background:#acf3e6}button.on,button[aria-pressed=true]{color:var(--mint);border-color:#46776f;background:#163634}button.bare{border:0;background:transparent;color:var(--dim)}button.bare:hover{color:white;background:#23303a}button svg,.ico{width:17px;height:17px;flex:none;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}button span{pointer-events:none}small,.minor{color:var(--dim);font-size:13px}p{margin:0}h1,h2{margin:0;font-weight:570;letter-spacing:-.04em;line-height:1.12}header,.tools,.row,footer,.range,.top,.modes{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{padding:14px 22px;border-bottom:1px solid var(--line);background:#101820;gap:18px}.brand{display:flex;align-items:center;font-size:21px;letter-spacing:-.8px;gap:10px;font-weight:600}.brand svg{width:30px;height:30px}.grow{flex:1}.context{border-left:1px solid #3a4651;padding-left:18px}.context b{display:block;font-size:15px;font-weight:550}.context small{display:block}.badge{color:#b2e2d8;display:inline-flex;align-items:center;gap:6px;font-size:13px}.main{max-width:1700px;margin:auto}.tools{background:var(--slab);padding:9px 16px;border-bottom:1px solid var(--line);gap:7px}.tools button{padding:6px 11px}.modes{gap:4px}.tools .scale{font-size:13px;min-width:46px;text-align:center;font-variant-numeric:tabular-nums}.tools .sep{height:24px;border-left:1px solid #374450;margin:0 6px}label{font-size:14px;color:#c4d1dc;display:flex;align-items:center;gap:8px}input[type=range]{accent-color:var(--mint);cursor:ew-resize;min-width:44px;width:100px;height:22px;margin:0}.workspace{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:2px;background:#2c3945;grid-template-rows:repeat(2,clamp(215px,calc((100dvh - 254px)/2),670px))}.panel{background:#020507;position:relative;overflow:hidden;min-width:0;touch-action:none;user-select:none}.panel:first-child{grid-row:span 2}.panel canvas{position:absolute;width:100%;height:100%;inset:0;cursor:crosshair;touch-action:none}.panel .cap,.panel .edge,.panel .readout,.panel .ruler{position:absolute;text-shadow:0 1px 4px black,0 0 6px black;pointer-events:none}.cap{top:12px;left:14px;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px}.cap:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent)}.edge{color:#becbd6;font:13px monospace;inset:50% auto auto 11px;transform:translateY(-50%)}.edge.right{left:auto;right:11px}.edge.up,.edge.down{left:50%;top:10px;transform:translateX(-50%)}.edge.down{top:auto;bottom:10px}.readout{bottom:10px;right:14px;color:#d5e1eb;font:13px ui-monospace,monospace}.ruler{top:12px;right:12px;max-width:55%;background:#0a2123;padding:3px 9px;border-radius:6px;color:var(--mint);font-size:14px}.range{padding:11px 18px;background:var(--slab);border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.range input{flex:1}.range output{min-width:90px;text-align:right;font-size:14px}.range label{color:white}.range button{min-width:38px;padding:6px;font-size:18px}footer{font-size:13px;color:var(--dim);padding:12px 18px;justify-content:space-between}footer strong{font-weight:500;color:#e3c797}
@@ -56,7 +56,7 @@ footer{margin-top:auto}#change{color:var(--mint)}
 <button id="enter" class="act" type="submit">Open viewer</button>
 <div id="state" role="status" aria-live="polite"></div>
 </form>
-<div id="visit-time" class="how" hidden></div><div class="how">Scans are decrypted in this browser. The viewer locks after 10 minutes of inactivity.</div>
+<div class="how">Scans are decrypted in this browser. The viewer locks after 10 minutes of inactivity.</div>
 </div></section>
 <div class="studybar" id="switcher" hidden><span>Study</span><div id="choices" role="group" aria-label="Choose a study"></div><span class="grow"></span><span id="resolution" hidden></span><progress hidden id="hdprogress" max="672" value="0" aria-label="Full resolution"></progress><span id="loadstatus" role="status"></span><button id="native" hidden>Load full resolution</button><button id="retry" hidden>Try again</button></div>
 <section id="viewer" hidden>
@@ -77,8 +77,7 @@ footer{margin-top:auto}#change{color:var(--mint)}
 const unpack64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const envelopes=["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"],counts={"b4e14017f67b8ec9.bin": 9, "fb1c2cac9fd7c3b4.bin": 8, "a0ad0aa22e22a04e.bin": 8};
 const invite={"salt":"cBnhqwbUQSzXh6vVybWHNQ==","box":"NvxfJR3HTPxjpRwXt2ADmX8B2viThxx/66lJUQJGgAnvg9C9hCVbu73gBVZaMnOhCDHR2OKHF/2qzFuVHpigKUgMoG64lLbpDS1cPQ9n27F3tyhaCnvz24/YvgVr4LWMN2yN7oS+OSEvwQDDUt15JHdqFAyTx+345Z+6jTukpl2ljqQmEkZCpC6ldAtuq/xTMFhOMGmyDTXoNWXMQ8XHSTGHA1jObAFYUEJG4AK/Yg4Sw235qspBN/27fd0LPVDXdifZoEePyYQM1Gtz+PYSnFJON8hhjfxBycl5XL4KDo4lnR9cBXvIPKa3mBNBBonR8n7wqqmSxMUV9IecSKWMTqEZDmui8izepVnyGfgZN2R1fjdzvkHIXWJK2mKYBzklRTBsTprPWc99ATXfkh3CPgnlsJPq1VTpe/zgS4dZwnVX8PRRnOx7Q4pg2Di54E9e+igJbv/lST0oIn6YQCWz0gx5en3B24SRDE5SAXEAtfPzZLfnJ242a4u/C8z9bDrn2DfcOvnq8Zu2HPqfQb265JQAtdMdfrmHy7hLbhKKcYVmvAj0rjiaOtm2sz7sKptk5Zm3VNgqiVoin1WR7MsP9iQV/MAYA/fi2SJiNPBMJ0fvoJyKV4BmEjXTuX6qqQuWYnzxVLXl9BapQf0cr5d03jJjUCkj34twpt0Qm3s5UEw6G/yKf/XIR9w0ZEV1TMi1onnXLg7T6HnEoX72"};
-const visitEnd=Date.parse('2026-12-24T10:00:00-08:00');
-let ticket='',visitTimer=0,failures=0,pauseUntil=0;
+let ticket='',failures=0,pauseUntil=0;
 function getVisit(){
  const m=/^#visit=([a-zA-Z0-9_-]{32})$/.exec(location.hash);
  if(!m)return;
@@ -89,23 +88,14 @@ function getVisit(){
  $('prompt').textContent='Appointment PIN';
  const p=$('pin');p.placeholder='4 digits';p.inputMode='numeric';p.maxLength=4;
  $('privacy').lastChild.textContent=' Appointment access';
- if(Date.now()>=visitEnd){endVisit();return}
- $('visit-time').hidden=false;
- $('visit-time').textContent='PIN access ends in this viewer on '+new Date(visitEnd).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'})+'.';
- visitTimer=setTimeout(endVisit,visitEnd-Date.now());
-}
-function endVisit(){
- clearTimeout(visitTimer);ticket='';lock('This appointment link has expired. Request a new link from the sender.');
- $('enter').disabled=$('pin').disabled=$('reveal').disabled=true;
 }
 async function openVisit(pin,token){
- if(!/^[0-9]{4}$/.test(pin)||!/^[a-zA-Z0-9_-]{32}$/.test(token)||Date.now()>=visitEnd)return null;
+ if(!/^[0-9]{4}$/.test(pin)||!/^[a-zA-Z0-9_-]{32}$/.test(token))return null;
  const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(token+':'+pin),'PBKDF2',false,['deriveKey']);
  const aes=await crypto.subtle.deriveKey({name:'PBKDF2',iterations:600000,hash:'SHA-256',salt:unpack64(invite.salt)},key,{name:'AES-GCM',length:128},false,['decrypt']);
  const buf=unpack64(invite.box);
  try{
   const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.subarray(0,12)},aes,buf.subarray(12));
-  if(Date.now()>=visitEnd)return null;
   return JSON.parse(new TextDecoder().decode(data))
  }catch{return null}
 }
@@ -227,7 +217,6 @@ async function loadNative(){
  let next=0,done=0;
  const check=()=>{
   if(hdSession!==session||signal.aborted||current[active]!==item)throw Error('Stopped');
-  if(ticket&&Date.now()>=visitEnd){endVisit();throw Error('Expired')}
   if(Date.now()>=expiry){lock('Locked after 10 minutes of inactivity.');throw Error('Expired')}
  };
  async function worker(){
@@ -292,7 +281,7 @@ function lock(message=''){
  $('enter').disabled=false;$('pin').disabled=false;$('hint').textContent='Encrypted studies';
 }
 function keepAlive(){
- if(!current.length)return;if(ticket&&Date.now()>=visitEnd)return endVisit();
+ if(!current.length)return;
  if(Date.now()>=expiry)return lock('Locked after 10 minutes of inactivity.');
  expiry=Date.now()+600000;clearTimeout(timeout);timeout=setTimeout(()=>lock('Locked after 10 minutes of inactivity.'),600000)
 }
@@ -319,7 +308,6 @@ async function submit(e){
  if(!globalThis.crypto?.subtle||!globalThis.DecompressionStream){$('state').textContent='Open this HTTPS link in a current browser.';return}
  const token=++seq;$('enter').disabled=$('pin').disabled=true;
  try{
-  if(ticket&&Date.now()>=visitEnd){endVisit();return}
   if(ticket&&Date.now()<pauseUntil){$('state').textContent='Please wait a minute before trying again.';return}
   let list=ticket?await openVisit($('pin').value.trim(),ticket):await unlock($('pin').value);
   if(token!==seq)return;
