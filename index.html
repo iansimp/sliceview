@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LMEFiYNegiFN2u9Q9oBPggle37k6QH1lfUppWSmlO7w='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self' https://raw.githubusercontent.com/iansimp/sliceview/46139b557a8aa4e458c1292a67122b27b93c0b7a/; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-T0dhjzPJgjMi7KI7n45V96xz51eMYRv2nSTOjfRXyLg='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self' https://raw.githubusercontent.com/iansimp/sliceview/46139b557a8aa4e458c1292a67122b27b93c0b7a/; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Sliceview · Dental CBCT</title>
 <style>
 *{box-sizing:border-box}body{color-scheme:dark;background:#0c1116;color:#f3f6f9;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;--dim:#abbac6;--mint:#89e4d5;--line:#2a343e;--slab:#151e26}button,input,select{font:inherit;color:inherit}button,select{border:1px solid #37434e;background:#202b35;padding:8px 13px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:37px}button:hover,select:hover{background:#2a3945}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}button.act{background:var(--mint);color:#0c2427;font-weight:600;border-color:transparent}button.act:hover{background:#acf3e6}button.on,button[aria-pressed=true]{color:var(--mint);border-color:#46776f;background:#163634}button.bare{border:0;background:transparent;color:var(--dim)}button.bare:hover{color:white;background:#23303a}button svg,.ico{width:17px;height:17px;flex:none;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}button span{pointer-events:none}small,.minor{color:var(--dim);font-size:13px}p{margin:0}h1,h2{margin:0;font-weight:570;letter-spacing:-.04em;line-height:1.12}header,.tools,.row,footer,.range,.top,.modes{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{padding:14px 22px;border-bottom:1px solid var(--line);background:#101820;gap:18px}.brand{display:flex;align-items:center;font-size:21px;letter-spacing:-.8px;gap:10px;font-weight:600}.brand svg{width:30px;height:30px}.grow{flex:1}.context{border-left:1px solid #3a4651;padding-left:18px}.context b{display:block;font-size:15px;font-weight:550}.context small{display:block}.badge{color:#b2e2d8;display:inline-flex;align-items:center;gap:6px;font-size:13px}.main{max-width:1700px;margin:auto}.tools{background:var(--slab);padding:9px 16px;border-bottom:1px solid var(--line);gap:7px}.tools button{padding:6px 11px}.modes{gap:4px}.tools .scale{font-size:13px;min-width:46px;text-align:center;font-variant-numeric:tabular-nums}.tools .sep{height:24px;border-left:1px solid #374450;margin:0 6px}label{font-size:14px;color:#c4d1dc;display:flex;align-items:center;gap:8px}input[type=range]{accent-color:var(--mint);cursor:ew-resize;min-width:44px;width:100px;height:22px;margin:0}.workspace{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:2px;background:#2c3945;grid-template-rows:repeat(2,clamp(215px,calc((100dvh - 254px)/2),670px))}.panel{background:#020507;position:relative;overflow:hidden;min-width:0;touch-action:none;user-select:none}.panel:first-child{grid-row:span 2}.panel canvas{position:absolute;width:100%;height:100%;inset:0;cursor:crosshair;touch-action:none}.panel .cap,.panel .edge,.panel .readout,.panel .ruler{position:absolute;text-shadow:0 1px 4px black,0 0 6px black;pointer-events:none}.cap{top:12px;left:14px;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px}.cap:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent)}.edge{color:#becbd6;font:13px monospace;inset:50% auto auto 11px;transform:translateY(-50%)}.edge.right{left:auto;right:11px}.edge.up,.edge.down{left:50%;top:10px;transform:translateX(-50%)}.edge.down{top:auto;bottom:10px}.readout{bottom:10px;right:14px;color:#d5e1eb;font:13px ui-monospace,monospace}.ruler{top:12px;right:12px;max-width:55%;background:#0a2123;padding:3px 9px;border-radius:6px;color:var(--mint);font-size:14px}.range{padding:11px 18px;background:var(--slab);border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.range input{flex:1}.range output{min-width:90px;text-align:right;font-size:14px}.range label{color:white}.range button{min-width:38px;padding:6px;font-size:18px}footer{font-size:13px;color:var(--dim);padding:12px 18px;justify-content:space-between}footer strong{font-weight:500;color:#e3c797}
@@ -34,6 +34,9 @@ footer{margin-top:auto}#change{color:var(--mint)}
 #resolution{font-size:13px;font-weight:600;color:var(--mint)}
 #loadstatus:empty{display:none}
 @media(max-width:740px){#native{font-size:13px;padding:7px 10px}#hdprogress{width:68px}.studybar{gap:6px}#resolution{margin-left:4px}}
+.panel .guides{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden}
+#wheelControl{display:flex;align-items:center;gap:7px;color:var(--dim);font-size:13px}
+#wheelStep{font-size:13px;padding:5px 7px;min-height:32px}
 </style></head><body>
 <header>
 <div class="brand"><svg viewBox="0 0 32 32" fill="none" stroke="#89e4d5" stroke-width="2" stroke-linejoin="round"><path d="M2 10 16 3l14 7-14 7z" fill="#254f50"/><path d="m2 16 14 7 14-7M2 22l14 7 14-7"/></svg>Sliceview</div>
@@ -58,7 +61,7 @@ footer{margin-top:auto}#change{color:var(--mint)}
 </form>
 <div class="how">Scans are decrypted in this browser. The viewer locks after 10 minutes of inactivity.</div>
 </div></section>
-<div class="studybar" id="switcher" hidden><span>Study</span><div id="choices" role="group" aria-label="Choose a study"></div><span class="grow"></span><span id="resolution" hidden></span><progress hidden id="hdprogress" max="672" value="0" aria-label="Full resolution"></progress><span id="loadstatus" role="status"></span><button id="native" hidden>Load full resolution</button><button id="retry" hidden>Try again</button></div>
+<div class="studybar" id="switcher" hidden><span>Study</span><div id="choices" role="group" aria-label="Choose a study"></div><span class="grow"></span><span id="resolution" hidden></span><label id="wheelControl" hidden>Scroll <select id="wheelStep" title="Slices per scroll step. Arrow keys still move one slice." aria-label="Slices per scroll step"><option value="1">1 slice</option><option value="2">2 slices</option><option value="4">4 slices</option></select></label><progress hidden id="hdprogress" max="672" value="0" aria-label="Full resolution"></progress><span id="loadstatus" role="status"></span><button id="native" hidden>Load full resolution</button><button id="retry" hidden>Try again</button></div>
 <section id="viewer" hidden>
 <div class="tools">
 <div class="modes"><button id="slices" aria-pressed="true">Slices</button><button id="surface" aria-pressed="false">3D preview</button></div><div class="sep"></div>
@@ -166,6 +169,7 @@ function stopHD(){
  const session=hdSession;hdSession=null;
  if(session){session.control.abort();disposeFrames(session.frames)}
  if(V?.native)disposeFrames(V.frames);
+ $('wheelControl').hidden=true;$('wheelStep').value='1';
  $('native').hidden=true;$('hdprogress').hidden=true;$('resolution').hidden=true;
 }
 function hdPrompt(item){
@@ -176,17 +180,20 @@ function hdPrompt(item){
  $('resolution').hidden=false;$('resolution').textContent='Preview';
  $('hdprogress').hidden=true
 }
+// Store 8 x 32 tiles so vertical slices also read nearby bytes.
+// Each pixel pair uses exactly three bytes, as in the linear layout.
 function compact(raw){
  const packed=new Uint8Array(960000);
- for(let i=0,j=0;i<640000;i+=2){
-  const a=raw[i],b=raw[i+1];
-  packed[j++]=a;packed[j++]=(a>>8)|(b<<4);packed[j++]=b>>4
+ for(let y=0;y<800;y++){
+  let p=y*800,k=(y>>5)*38400+(y&31)*12;
+  for(let x=0;x<800;x+=8,k+=384){
+   for(let q=k;q<k+12;q+=3){
+    const a=raw[p++],b=raw[p++];
+    packed[q]=a;packed[q+1]=(a>>8)|(b<<4);packed[q+2]=b>>4
+   }
+  }
  }
  raw.fill(0);return {packed}
-}
-function sample(packed,i){
- const k=i+(i>>1);
- return (i&1)?(packed[k]>>4)|(packed[k+1]<<4):packed[k]|((packed[k+1]&15)<<8)
 }
 async function getBlock([file,size],signal){
  for(let attempt=0;attempt<3;attempt++){
@@ -257,7 +264,7 @@ async function loadNative(){
   xyz=[xyz[0]*4+2,xyz[1]*4+2,xyz[2]*4];line=drag=null;mode3=false;
   windows.forEach(o=>o.key=null);$('slider').max=672;
   $('detail').textContent='800 × 800 · 672 slices · 0.22 mm · 12-bit';
-  $('resolution').textContent='Full resolution · 2D';
+  $('resolution').textContent='Full resolution · 2D';$('wheelControl').hidden=false;
   $('loadstatus').textContent='';progress.hidden=button.hidden=true;paint()
  }catch(e){
   if(hdSession!==session)return;
@@ -270,7 +277,7 @@ function clearImage(){
  stopHD();
  if(V?.small)V.small.fill(0);
  V=mesh=mini=drag=line=null;
- for(const w of windows){w.cv.width=w.a.width=0;w.key=null;w.read.textContent=w.ruler.textContent=''}
+ windows.forEach(releasePane);
  $('viewer').hidden=$('meta').hidden=true;$('name').textContent=$('detail').textContent=$('hint').textContent='';
 }
 function lock(message=''){
@@ -359,7 +366,7 @@ function three(ctx,w,h){
   let v=z[i];if(v===-999)continue;
   let dx=(z[i+1]-z[i-1])*s/2,dy=(z[i+side]-z[i-side])*s/2;
   let light=(.74+.34*dx+.55*dy)/Math.sqrt(1+dx*dx+dy*dy),f=(.24+.76*Math.max(0,light))*clamp(.77+v*.002,.38,1);
-  im.data.set([255*f,235*f,206*f,255],4*i)
+  const q=4*i;im.data[q]=255*f;im.data[q+1]=235*f;im.data[q+2]=206*f;im.data[q+3]=255
  }
  g.putImageData(im,0,0);ctx.drawImage(a,(w-Math.min(w,h))/2,(h-Math.min(w,h))/2,Math.min(w,h),Math.min(w,h));
  if(!mesh.length){ctx.fillStyle='#eee';ctx.textAlign='center';ctx.fillText('Lower the 3D cutoff',w/2,h/2)}
@@ -368,51 +375,133 @@ function geometry(i){
  let c=windows[i].cv,w=c.clientWidth,h=c.clientHeight,[u,v]=maps[i],W=V.dims[u]*V.step[u],H=V.dims[v]*V.step[v],s=Math.min(w/W,h/H)*zoom;
  return {w,h,left:(w-W*s)/2+pans[i][0]*s,top:(h-H*s)/2+pans[i][1]*s,width:W*s,height:H*s,s}
 }
-function raster(i){
- let [u,v,k]=maps[i],img=windows[i],key=[xyz[k],$('level').value,$('width').value].join(':');
- if(img.key===key)return img.a;
- let a=img.a,n=a.width=V.dims[u],h=a.height=V.dims[v],g=a.getContext('2d'),im=g.createImageData(n,h),lo=+$('level').value-+$('width').value/2,m=255/+$('width').value,mask=(1<<V.bits)-1,shift=32-V.bits;
- for(let y=0,q=0;y<h;y++){
-  let z=i===0?xyz[2]:h-1-y,{raw,packed}=V.frames[z],p=i===0?y*n:i===1?xyz[0]:xyz[1]*n,step=i===1?V.dims[0]:1;
-  for(let x=0;x<n;x++,p+=step,q+=4){
-   let value=packed?sample(packed,p):V.signed?(raw[p]<<shift)>>shift:raw[p]&mask,b=(value*V.slope+V.offset-lo)*m;
-   im.data[q]=im.data[q+1]=im.data[q+2]=b;im.data[q+3]=255
+// Use the same clamping and tie rounding as ImageData on every platform.
+let shadeKey='',shades;
+function palette(){
+ const level=+$('level').value,width=+$('width').value;
+ const key=[V.bits,V.slope,V.offset,level,width].join(':');
+ if(key!==shadeKey){
+  const lo=level-width/2,m=255/width,bytes=new Uint8ClampedArray(4<<V.bits);
+  for(let j=0,q=0;j<(1<<V.bits);j++,q+=4){
+   bytes[q]=bytes[q+1]=bytes[q+2]=(j*V.slope+V.offset-lo)*m;
+   bytes[q+3]=255
+  }
+  shades=new Uint32Array(bytes.buffer);shadeKey=key
+ }
+ return shades
+}
+function readRow(out,q,b,y,lut){
+ let k=(y>>5)*38400+(y&31)*12;
+ for(let x=0;x<800;x+=8,k+=384){
+  for(let j=k;j<k+12;j+=3){
+   const mid=b[j+1];
+   out[q++]=lut[b[j]|((mid&15)<<8)];
+   out[q++]=lut[(mid>>4)|(b[j+2]<<4)]
   }
  }
- g.putImageData(im,0,0);img.key=key;return a
+}
+function readColumn(out,q,b,x,lut){
+ const first=(x>>3)*384+(x&7)+((x&7)>>1),shift=(x&1)*4;
+ for(let band=first;band<960000;band+=38400){
+  for(let p=band;p<band+384;p+=12)
+   out[q++]=lut[((b[p]|(b[p+1]<<8))>>shift)&4095]
+ }
+}
+function raster(i){
+ const [u,v,k]=maps[i],img=windows[i],lut=palette(),index=xyz[k],key=shadeKey+':'+index;
+ if(img.key===key)return img.a;
+ const a=img.a,n=V.dims[u],h=V.dims[v];
+ if(!img.pixels||a.width!==n||a.height!==h){
+  if(img.pixels)img.pixels.fill(0);
+  a.width=n;a.height=h;
+  img.g=a.getContext('2d');
+  img.im=img.g.createImageData(n,h);
+  img.pixels=new Uint32Array(img.im.data.buffer,img.im.data.byteOffset,n*h)
+ }
+ const out=img.pixels;
+ if(V.native){
+  if(i===0){
+   const b=V.frames[index].packed;
+   for(let y=0;y<h;y++)readRow(out,y*n,b,y,lut)
+  }else{
+   const read=i===1?readColumn:readRow;
+   for(let y=0;y<h;y++)read(out,y*n,V.frames[h-1-y].packed,index,lut)
+  }
+ }else{
+  for(let y=0,q=0;y<h;y++){
+   const raw=V.frames[i===0?index:h-1-y].raw,step=i===1?V.dims[0]:1;
+   let p=i===0?y*n:i===1?index:index*n;
+   for(let x=0;x<n;x++,p+=step)out[q++]=lut[raw[p]]
+  }
+ }
+ img.g.putImageData(img.im,0,0);img.key=key;return a
+}
+function setText(el,value){if(el.textContent!==value)el.textContent=value}
+function pathData(el,value){if(el.getAttribute('d')!==value)el.setAttribute('d',value)}
+function releasePane(pane){
+ pane.pixels?.fill(0);pane.pixels=pane.im=pane.g=null;
+ pane.cv.width=pane.a.width=0;
+ pane.key=pane.drawn=pane.rot=null;
+ for(const p of pane.lines||[])p.removeAttribute('d');
+ pane.read.textContent=pane.ruler.textContent=''
 }
 function draw(){
  pending=0;if(!V)return;
+ const sizes=windows.map((_,i)=>geometry(i));
+ const ratio=Math.min(2,devicePixelRatio||1);
  windows.forEach((pane,i)=>{
- let {cv,caption,read,ruler,node}=pane,{w,h,left,top,width,height,s}=geometry(i),ratio=Math.min(2,devicePixelRatio||1),[u,v,k]=maps[i],rot=mode3&&i===0;
- cv.width=Math.round(w*ratio);cv.height=Math.round(h*ratio);let ctx=cv.getContext('2d');ctx.scale(ratio,ratio);
- caption.textContent=rot?'3D preview':names[i];read.textContent=rot?'Drag to rotate':(xyz[k]+1)+' / '+V.dims[k];
- node.querySelectorAll('.edge').forEach(e=>e.hidden=rot);ruler.hidden=true;
- cv.style.cursor=rot?'grab':measuring?'crosshair':zoom>1?'move':'crosshair';
- if(rot){three(ctx,w,h);return}
- ctx.drawImage(raster(i),left,top,width,height);
- let px=left+(xyz[u]+.5)*V.step[u]*s,py=top+((i?V.dims[v]-1-xyz[v]:xyz[v])+.5)*V.step[v]*s;
- if(showCross){
-  ctx.globalAlpha=.84;ctx.strokeStyle=colors[u];ctx.beginPath();ctx.moveTo(px,0);ctx.lineTo(px,py-6);ctx.moveTo(px,py+6);ctx.lineTo(px,h);ctx.stroke();
-  ctx.strokeStyle=colors[v];ctx.beginPath();ctx.moveTo(0,py);ctx.lineTo(px-6,py);ctx.moveTo(px+6,py);ctx.lineTo(w,py);ctx.stroke();ctx.globalAlpha=1;
- }
- if(line&&line.i===i&&line.slice===xyz[k]){
-  let {a,b}=line;ctx.beginPath();ctx.moveTo(left+a[0]*s,top+a[1]*s);ctx.lineTo(left+b[0]*s,top+b[1]*s);ctx.strokeStyle='#88ffcc';ctx.lineWidth=2;ctx.stroke();
-  for(let q of [a,b]){ctx.beginPath();ctx.arc(left+q[0]*s,top+q[1]*s,3,0,Math.PI*2);ctx.fillStyle='#88ffcc';ctx.fill()}
-  ruler.textContent='≈ '+Math.hypot(a[0]-b[0],a[1]-b[1]).toFixed(1)+' mm';ruler.hidden=false
- }
+  const {cv,caption,read,ruler,node,lines}=pane,{w,h,left,top,width,height,s}=sizes[i],
+   [u,v,k]=maps[i],rot=mode3&&i===0;
+  if(!w||!h)return;
+  const cw=Math.round(w*ratio),ch=Math.round(h*ratio);
+  if(cv.width!==cw||cv.height!==ch){cv.width=cw;cv.height=ch;pane.drawn=null}
+  if(rot!==pane.rot){
+   caption.textContent=rot?'3D preview':names[i];
+   node.querySelectorAll('.edge').forEach(e=>e.hidden=rot);
+   pane.rot=rot;pane.drawn=null
+  }
+  setText(read,rot?'Drag to rotate':(xyz[k]+1)+' / '+V.dims[k]);
+  const cursor=rot?'grab':measuring?'crosshair':zoom>1?'move':'crosshair';
+  if(cv.style.cursor!==cursor)cv.style.cursor=cursor;
+  const source=rot?null:raster(i);
+  const stamp=rot?[w,h,ratio,yaw,pitch,zoom,$('threshold').value].join(':'):
+   [pane.key,w,h,ratio,left,top,width,height].join(':');
+  if(stamp!==pane.drawn){
+   const ctx=cv.getContext('2d');
+   ctx.setTransform(1,0,0,1,0,0);
+   ctx.clearRect(0,0,cw,ch);
+   ctx.setTransform(ratio,0,0,ratio,0,0);
+   if(rot)three(ctx,w,h);else ctx.drawImage(source,left,top,width,height);
+   pane.drawn=stamp
+  }
+  const px=left+(xyz[u]+.5)*V.step[u]*s,py=top+((i?V.dims[v]-1-xyz[v]:xyz[v])+.5)*V.step[v]*s;
+  const cross=showCross&&!rot;
+  pathData(lines[0],cross?'M'+px+' 0V'+(py-6)+'M'+px+' '+(py+6)+'V'+h:'');
+  pathData(lines[1],cross?'M0 '+py+'H'+(px-6)+'M'+(px+6)+' '+py+'H'+w:'');
+  const measured=!rot&&line&&line.i===i&&line.slice===xyz[k];
+  if(ruler.hidden!==!measured)ruler.hidden=!measured;
+  if(measured){
+   const {a,b}=line,x1=left+a[0]*s,y1=top+a[1]*s,x2=left+b[0]*s,y2=top+b[1]*s;
+   pathData(lines[2],'M'+x1+' '+y1+'L'+x2+' '+y2);
+   pathData(lines[3],'M'+x1+' '+y1+'h0M'+x2+' '+y2+'h0');
+   setText(ruler,'≈ '+Math.hypot(a[0]-b[0],a[1]-b[1]).toFixed(1)+' mm')
+  }else{pathData(lines[2],'');pathData(lines[3],'')}
  });
- $('slider').value=xyz[2]+1;$('count').textContent=(xyz[2]+1)+' / '+V.dims[2];$('prev').disabled=xyz[2]===0;$('next').disabled=xyz[2]===V.dims[2]-1;
- $('zoom').textContent=Math.round(zoom*100)+'%';$('minus').disabled=zoom<=1;$('plus').disabled=zoom>=4;
+ if(+$('slider').value!==xyz[2]+1)$('slider').value=xyz[2]+1;
+ setText($('count'),(xyz[2]+1)+' / '+V.dims[2]);
+ $('prev').disabled=xyz[2]===0;$('next').disabled=xyz[2]===V.dims[2]-1;
+ setText($('zoom'),Math.round(zoom*100)+'%');$('minus').disabled=zoom<=1;$('plus').disabled=zoom>=4;
  $('dens').hidden=!mode3;
- for(let [id,on] of Object.entries({cross:showCross,measure:measuring,slices:!mode3,surface:mode3}))$(id).setAttribute('aria-pressed',on);
- $('hint').textContent=measuring?'Drag across a 2D view to estimate distance.':mode3?'Drag to rotate the simplified surface. Adjust cutoff to change visible structures.':zoom>1?'Drag to pan. Click to locate. Scroll to move through slices.':'Click to locate across views. Scroll over any view to change slices.';
+ for(let [id,on] of Object.entries({cross:showCross,measure:measuring,slices:!mode3,surface:mode3})){
+  if($(id).getAttribute('aria-pressed')!==String(on))$(id).setAttribute('aria-pressed',on)
+ }
+ setText($('hint'),measuring?'Drag across a 2D view to estimate distance.':mode3?'Drag to rotate the simplified surface. Adjust cutoff to change visible structures.':zoom>1?'Drag to pan. Click to locate. Scroll to move through slices.':V.native?'Scroll over any view. Use ↑ or ↓ on a focused view for one slice.':'Click to locate across views. Scroll over any view to change slices.')
 }
 function paint(){if(!pending)pending=requestAnimationFrame(draw)}
 function reset(){
- xyz=V.dims.map((n,i)=>Math.floor(n*[.5,.41,.31][i]));zoom=1;pans=maps.map(()=>[0,0]);crossState(true);measuring=mode3=false;line=drag=mesh=null;yaw=-.34;pitch=.09;
+ $('wheelStep').value='1';xyz=V.dims.map((n,i)=>Math.floor(n*[.5,.41,.31][i]));zoom=1;pans=maps.map(()=>[0,0]);crossState(true);measuring=mode3=false;line=drag=mesh=null;yaw=-.34;pitch=.09;
  $('slider').max=V.dims[2];$('width').value=1900;$('level').value=260;$('threshold').value=360;
- windows.forEach(o=>o.key=null);paint()
+ windows.forEach(o=>o.key=o.drawn=null);paint()
 }
 function crossState(b){showCross=b}
 function scrollSlice(i,by){let k=maps[i][2];xyz[k]=clamp(xyz[k]+by,0,V.dims[k]-1);paint()}
@@ -425,12 +514,12 @@ function moveTo(e,i,start){
 }
 function initPanel(i){
  let node=document.createElement('div');node.className='panel';node.style.setProperty('--accent',colors[maps[i][2]]);
- node.innerHTML='<canvas tabindex="0"></canvas><span class="cap"></span><span class="readout"></span><span class="ruler" hidden></span>';
+ node.innerHTML='<canvas tabindex="0"></canvas><svg class="guides" aria-hidden="true" fill="none"><path stroke="'+colors[maps[i][0]]+'" opacity=".84"/><path stroke="'+colors[maps[i][1]]+'" opacity=".84"/><path stroke="#88ffcc" stroke-width="2"/><path stroke="#88ffcc" stroke-width="6" stroke-linecap="round"/></svg><span class="cap"></span><span class="readout"></span><span class="ruler" hidden></span>';
  const cv=node.firstElementChild;cv.setAttribute('aria-label',names[i]+' view. Use up and down keys to change slice.');
  [...edges[i]].forEach((l,k)=>{let tag=document.createElement('span');tag.className='edge '+['','right','up','down'][k];tag.textContent=l;node.append(tag)});
  $('grid').append(node);
- windows.push({cv,node,a:document.createElement('canvas'),caption:node.querySelector('.cap'),read:node.querySelector('.readout'),ruler:node.querySelector('.ruler')});
- cv.onwheel=e=>{if(!V)return;e.preventDefault();if(i||!mode3)scrollSlice(i,Math.sign(e.deltaY));else zoomBy(-Math.sign(e.deltaY)*.25)};
+ windows.push({cv,node,lines:node.querySelectorAll('.guides path'),a:document.createElement('canvas'),caption:node.querySelector('.cap'),read:node.querySelector('.readout'),ruler:node.querySelector('.ruler')});
+ cv.onwheel=e=>{if(!V||!e.deltaY)return;e.preventDefault();if(i||!mode3)scrollSlice(i,Math.sign(e.deltaY)*(V.native?+$('wheelStep').value:1));else zoomBy(-Math.sign(e.deltaY)*.25)};
  cv.onkeydown=e=>{if(!V)return;if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();scrollSlice(i,e.key==='ArrowDown'?1:-1)}};
  cv.onpointerdown=e=>{
   if(!V||drag)return;cv.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,y:e.clientY,yaw,pitch,pan:[...pans[i]],rot:!i&&mode3,panning:zoom>1&&!measuring};
