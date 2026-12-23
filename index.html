@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-69T2sGC1VXrpLepHdl8l2+1jN5A5DEYtl2esDrupiso='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-65QA4ru+bAs+U/fRdu0IeUfRfL7PMDMakAXGOsg/3Qs='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self' https://raw.githubusercontent.com/iansimp/sliceview/46139b557a8aa4e458c1292a67122b27b93c0b7a/; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Sliceview · Dental CBCT</title>
 <style>
 *{box-sizing:border-box}body{color-scheme:dark;background:#0c1116;color:#f3f6f9;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;--dim:#abbac6;--mint:#89e4d5;--line:#2a343e;--slab:#151e26}button,input,select{font:inherit;color:inherit}button,select{border:1px solid #37434e;background:#202b35;padding:8px 13px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:37px}button:hover,select:hover{background:#2a3945}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}button.act{background:var(--mint);color:#0c2427;font-weight:600;border-color:transparent}button.act:hover{background:#acf3e6}button.on,button[aria-pressed=true]{color:var(--mint);border-color:#46776f;background:#163634}button.bare{border:0;background:transparent;color:var(--dim)}button.bare:hover{color:white;background:#23303a}button svg,.ico{width:17px;height:17px;flex:none;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}button span{pointer-events:none}small,.minor{color:var(--dim);font-size:13px}p{margin:0}h1,h2{margin:0;font-weight:570;letter-spacing:-.04em;line-height:1.12}header,.tools,.row,footer,.range,.top,.modes{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{padding:14px 22px;border-bottom:1px solid var(--line);background:#101820;gap:18px}.brand{display:flex;align-items:center;font-size:21px;letter-spacing:-.8px;gap:10px;font-weight:600}.brand svg{width:30px;height:30px}.grow{flex:1}.context{border-left:1px solid #3a4651;padding-left:18px}.context b{display:block;font-size:15px;font-weight:550}.context small{display:block}.badge{color:#b2e2d8;display:inline-flex;align-items:center;gap:6px;font-size:13px}.main{max-width:1700px;margin:auto}.tools{background:var(--slab);padding:9px 16px;border-bottom:1px solid var(--line);gap:7px}.tools button{padding:6px 11px}.modes{gap:4px}.tools .scale{font-size:13px;min-width:46px;text-align:center;font-variant-numeric:tabular-nums}.tools .sep{height:24px;border-left:1px solid #374450;margin:0 6px}label{font-size:14px;color:#c4d1dc;display:flex;align-items:center;gap:8px}input[type=range]{accent-color:var(--mint);cursor:ew-resize;min-width:44px;width:100px;height:22px;margin:0}.workspace{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:2px;background:#2c3945;grid-template-rows:repeat(2,clamp(215px,calc((100dvh - 254px)/2),670px))}.panel{background:#020507;position:relative;overflow:hidden;min-width:0;touch-action:none;user-select:none}.panel:first-child{grid-row:span 2}.panel canvas{position:absolute;width:100%;height:100%;inset:0;cursor:crosshair;touch-action:none}.panel .cap,.panel .edge,.panel .readout,.panel .ruler{position:absolute;text-shadow:0 1px 4px black,0 0 6px black;pointer-events:none}.cap{top:12px;left:14px;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px}.cap:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent)}.edge{color:#becbd6;font:13px monospace;inset:50% auto auto 11px;transform:translateY(-50%)}.edge.right{left:auto;right:11px}.edge.up,.edge.down{left:50%;top:10px;transform:translateX(-50%)}.edge.down{top:auto;bottom:10px}.readout{bottom:10px;right:14px;color:#d5e1eb;font:13px ui-monospace,monospace}.ruler{top:12px;right:12px;max-width:55%;background:#0a2123;padding:3px 9px;border-radius:6px;color:var(--mint);font-size:14px}.range{padding:11px 18px;background:var(--slab);border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.range input{flex:1}.range output{min-width:90px;text-align:right;font-size:14px}.range label{color:white}.range button{min-width:38px;padding:6px;font-size:18px}footer{font-size:13px;color:var(--dim);padding:12px 18px;justify-content:space-between}footer strong{font-weight:500;color:#e3c797}
@@ -28,6 +28,12 @@ main.main{flex:1;display:flex;flex-direction:column;width:100%}
 .workspace{grid-template-rows:repeat(2,clamp(205px,calc((100dvh - 292px)/2),700px))}
 footer{margin-top:auto}#change{color:var(--mint)}
 @media(max-width:660px){.studybar{padding:8px 10px}.studybar>span:first-child{display:none}#choices button{padding:6px 13px}.workspace{grid-template-rows:90vw 50vw}header{gap:8px}.badge{font-size:12px}#sketch{width:123px}#gate{padding:25px 18px}.tools button{min-height:38px}.brand{font-size:17px}#choices{gap:5px}}
+#native{background:var(--mint);color:#0d2426;font-weight:600}
+#native:hover{background:#aff7e9}
+#hdprogress{width:100px;accent-color:var(--mint)}
+#resolution{font-size:13px;font-weight:600;color:var(--mint)}
+#loadstatus:empty{display:none}
+@media(max-width:740px){#native{font-size:13px;padding:7px 10px}#hdprogress{width:68px}.studybar{gap:6px}#resolution{margin-left:4px}}
 </style></head><body>
 <header>
 <div class="brand"><svg viewBox="0 0 32 32" fill="none" stroke="#89e4d5" stroke-width="2" stroke-linejoin="round"><path d="M2 10 16 3l14 7-14 7z" fill="#254f50"/><path d="m2 16 14 7 14-7M2 22l14 7 14-7"/></svg>Sliceview</div>
@@ -43,7 +49,7 @@ footer{margin-top:auto}#change{color:var(--mint)}
 <g stroke-linejoin="round" stroke="currentColor"><use href="#sheet" y="36" opacity=".21"/><use href="#sheet" y="27" opacity=".34"/><use href="#sheet" y="18" opacity=".5"/><use href="#sheet" y="9" opacity=".72"/><use href="#sheet" fill="url(#sh)" stroke-width="1.5"/>
 <path d="M58 34 Q88 19 118 34 M68 39 Q88 29 108 39" opacity=".65"/><path opacity=".4" d="M8 55H29 M147 55H168 M88 1V13 M88 90V105"/></g></svg>
 <h1 id="headline">Open shared scans</h1>
-<p id="guide">Enter the access code you received to view the dental CBCT previews.</p>
+<p id="guide">Enter the access code you received to view the dental CBCT scans.</p>
 <form id="access" autocomplete="off">
 <label id="prompt" for="pin">Access code</label>
 <div class="box"><input type="password" id="pin" placeholder="Paste your code" required autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="100"><button id="reveal" type="button" class="bare">Show</button></div>
@@ -52,10 +58,10 @@ footer{margin-top:auto}#change{color:var(--mint)}
 </form>
 <div id="visit-time" class="how" hidden></div><div class="how">Scans are decrypted in this browser. The viewer locks after 10 minutes of inactivity.</div>
 </div></section>
-<div class="studybar" id="switcher" hidden><span>Study</span><div id="choices" role="group" aria-label="Choose a study"></div><span class="grow"></span><span id="loadstatus" role="status"></span><button id="retry" hidden>Try again</button></div>
+<div class="studybar" id="switcher" hidden><span>Study</span><div id="choices" role="group" aria-label="Choose a study"></div><span class="grow"></span><span id="resolution" hidden></span><progress hidden id="hdprogress" max="672" value="0" aria-label="Full resolution"></progress><span id="loadstatus" role="status"></span><button id="native" hidden>Load full resolution</button><button id="retry" hidden>Try again</button></div>
 <section id="viewer" hidden>
 <div class="tools">
-<div class="modes"><button id="slices" aria-pressed="true">Slices</button><button id="surface" aria-pressed="false">3D</button></div><div class="sep"></div>
+<div class="modes"><button id="slices" aria-pressed="true">Slices</button><button id="surface" aria-pressed="false">3D preview</button></div><div class="sep"></div>
 <button id="cross" aria-label="Toggle crosshairs" title="Crosshairs"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v6m0 8v6M2 12h6m8 0h6"/></svg><span class="hide">Crosshairs</span></button>
 <button id="measure" title="Drag a line on a 2D view to estimate distance"><svg viewBox="0 0 24 24"><path d="m3 15 12-12 6 6L9 21zM7 11l3 3m0-6 2 2m1-5 3 3"/></svg>Measure</button>
 <div class="sep"></div><button id="minus" aria-label="Zoom out">−</button><span id="zoom" class="scale">100%</span><button id="plus" aria-label="Zoom in">+</button>
@@ -65,7 +71,7 @@ footer{margin-top:auto}#change{color:var(--mint)}
 <div class="workspace" id="grid"></div>
 <div class="range"><label for="slider" id="lab">Axial slice</label><button id="prev" aria-label="Previous slice">−</button><input id="slider" type="range" min="1"><button id="next" aria-label="Next slice">+</button><output for="slider" id="count"></output><label id="dens" hidden>3D cutoff <input type="range" id="threshold" min="-500" max="2400" step="20" value="480"></label></div>
 </section>
-<footer><span id="hint">Encrypted study previews</span><strong>Reference only · Not validated for diagnosis or treatment planning</strong></footer>
+<footer><span id="hint">Encrypted studies</span><strong>Reference only · Not validated for diagnosis or treatment planning</strong></footer>
 </main>
 <script>const $=id=>document.getElementById(id),clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
 const unpack64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
@@ -79,7 +85,7 @@ function getVisit(){
  ticket=m[1];
  history.replaceState(null,'',location.pathname);
  $('headline').textContent='Open shared scans';
- $('guide').textContent='Enter the four-digit PIN provided separately to open all three dental CBCT previews.';
+ $('guide').textContent='Enter the four-digit PIN provided separately to open all three dental CBCT scans.';
  $('prompt').textContent='Appointment PIN';
  const p=$('pin');p.placeholder='4 digits';p.inputMode='numeric';p.maxLength=4;
  $('privacy').lastChild.textContent=' Appointment access';
@@ -137,7 +143,142 @@ async function downloadStudy(item,signal){
  return data
 }
 let current=[],active=-1,request=null,timeout,seq=0,expiry=0;
+function decodeSlice(bytes){
+ const pix=new Uint16Array(640000);
+ let p=0;
+ for(let i=0;i<640000;){
+  const k=bytes[p++];
+  if(k===255){for(let j=0;j<32;j++,i++)pix[i]=(5*((pix[i-1]||0)+(pix[i-800]||0))-2*(pix[i-801]||0)+4)>>3;continue}
+  if(!(k<=14))throw Error('Invalid image block');
+  const mask=(1<<k)-1;
+  let n=0;
+  for(let j=0;j<32;j++,i++){
+   let q=0,u=bytes[p]>>>n;
+   while(!u){q+=8-n;n=0;u=bytes[++p];if(p>=bytes.length)throw Error('Short block')}
+   let r=31-Math.clz32(u&-u);q+=r;n+=r+1;
+   let x=(q<<k)|(((bytes[p]|bytes[p+1]<<8|bytes[p+2]<<16)>>>n)&mask);
+   n+=k;p+=n>>3;n&=7;
+   let a=pix[i-1]||0,b=pix[i-800]||0,c=pix[i-801]||0;
+   pix[i]=((5*(a+b)-2*c+4)>>3)+((x>>>1)^-(x&1));
+  }
+  if(n)p++
+ }
+ if(p!==bytes.length)throw Error('Length mismatch');
+ return pix
+}
+const nativeBlocks={"fb1c2cac9fd7c3b4.bin":[["7129b941f5af92fb3ed64870.bin",15122533,"IawjdtjVKCCkB/03SuH53tqP0jqH5x95x2tadYg8iRc="],["e33e1675a311296c49cb96bb.bin",16067842,"5XsHNjkZD0DnIye0pa6IZnPcsBACAA/95n7hkT7AlkA="],["d21be26520113a3d7742e05b.bin",16428344,"EYiQtzBv0pthbz3L1Dxs0Y0P2OPROlWHtMhEH5hTUrE="],["9d4800fae0118428f5ee8273.bin",16723554,"Y3jucIcZg5S38sOTtgUfVy4kV3PjszDe0m8MDSDsKt8="],["f2d4fc4a05912d8b94c3ef15.bin",17102942,"dud7y/7G3N1A0lK8Ewz4z6Resa1uoqQz0hjVRCg4vf8="],["3ddb4caa9b4da5751d5a2b76.bin",17063855,"tfuU6Kt+71hARVI7Mhv6+Gw6gsweB45d0yv5DaVydgs="],["97cddd8ee5c443ba24a895c6.bin",17082951,"goHTJ2ZcJjDs0dnJiTbrsLN5yHuaBLPlCFb970nnutg="],["a9c697132eacf65b834ee6f9.bin",17432175,"41RoU8lvGUpqENBLj0OmoKv5l/j72X2lkwaJEhV1QrY="],["74be4bb9a3c301776a6c84a4.bin",17703898,"Slj+YoVJXbzQ7QPS1XVHrFzaA92tJnBaZnqWmB7rSrE="],["05b65f64b315c5a3b8d6790a.bin",17964554,"2aG964L7eMg076et78BHFWTAiytdx6ZiEXWHrvwEEs4="],["9499887fc7985023c884a646.bin",18228518,"/P9sjrTn8PQww6S7Yh1kZyVadOVSZHKCQvikbcazS+w="],["e210909b19f891799a110a82.bin",18397590,"1LIMziciHzbb0obC5gaEBWl5uSDJTIrUc40xmleknJo="],["b0b2abb4f42587d81ed6a875.bin",18510561,"iWX+n4POVO2ORVUg+sDGORSQ/XSFNG8roKdOMmieRxE="],["ac6ad98de88ff30996ab3178.bin",18598265,"Lz6jFRyq9hpBw2SN0tX2Lxo7xlOeSrofWodu9uUg2Kg="],["7363fd6f2357eebbe61b223d.bin",18686283,"S8WvKYcOU3rnx5LirGcTAXJmDy22FhMHCt4eQzsE4yI="],["35e82de62a0fa936f2753130.bin",18743835,"74+U7BnWXfIPswlzXWPbMXdrUg5upvDH+fexyhvvwjg="],["52eefbae9e5f166824456ff2.bin",18616199,"3gxL5mSYIrl2JKTL0ris4gJXmFZavvCPbuvjMGyJIOc="],["4376a3be4e889342c1ecba17.bin",18140829,"pGDzS7aoqecPTdjhKZo7g92XtJ5k3Le5kaIIOvRCeV4="],["296e59facff776f33935914f.bin",17219422,"g39IGo2UoNZfD2PA6EnWRw4l+fYXQMQNIawoDUHe4ps="],["79bbd84150c8ecd12b64d63c.bin",16155429,"Gil/r4mKgMCqHnJVEHI8dKXGzUlxSp5Jz8auc41WPeY="],["11e8d5deef89ddc0d13266df.bin",15341026,"2Nn/jyH+s7C2PeFHGk4UXchAE6Yo+omTDZqAIxXf+gg="],["a79182847ec9a0608cac5892.bin",14737423,"1YCwrn3xyctDPc00A8MwdNkLk1jdTlwHZcweL1BoFSQ="],["2c182878f9124c873edc79dd.bin",14176587,"wqDAc9FvJz1UogILZMoBeLLmsQPcoMjAmuZqBNk4CUo="],["12fc204dfcfbc004620ff9a5.bin",13662133,"QiBFGQOj4TmZfeWvqzRkiwl1ld5Cdld2wVXrqE7UxxA="]],"b4e14017f67b8ec9.bin":[["d09341b00e61533cecbd6cee.bin",14872254,"sErT3f/5LmnPguq1gis0nPjm064uwkMF59BN1iwBJqA="],["bc33a1f30710771b3822ff42.bin",16534271,"5OpdZCehTwBOwrsuXhoRexn3Xo/knnIgWAGIIVd+rxU="],["c8675f631be4c66c4e8a0ccb.bin",17286729,"B/dYk1j3mRG7ddgYdMP/MqT0GZur7Uifg40KTCxiTlY="],["23e46a0c69ea3d96aff7632f.bin",17925735,"r9OFqj2FMiyjFuBB8rD88ZPj3xWBAh3DC/7belq0MBs="],["627c87f0a518fdb0eb738391.bin",18327467,"dpbS6JDEtA3XlMFAD2WGDTmU4zmhN8JjLg7VEnedgAA="],["2cf499bebf51cb2a6f992314.bin",18643877,"ywpkNzS/3zFwM0G15Z9jC2YCUZsFA2ynYJdVURPk024="],["d0c2d65b4d7979765bb466a1.bin",18947097,"Jy1iYAV+69tA13yR7I4zgprcTHJ1MT/4OrtBcJXn62A="],["e17a35bdef1e503a5eaaec90.bin",19207243,"IdJmQP3bvyToDOMP7mOZ2VTyCnm5ByGlKhZUHwgqLLo="],["7141ae21a1387b284c94538a.bin",19425487,"waYqcQoaInK6Y/5RlnvKGU+cXJqTfM5zDrszIv13f5M="],["331ce5704c006776daf4ed1e.bin",19573256,"ZPu6RY8tM/j2PQG0GLXVSQmIi3vb8Oj1m9dXCmHpJ/E="],["0c6106070bccfa1b8ce2250d.bin",19623062,"a3Dr0A+q9AdcmccLnNjyAB69bBTCvsvIn1SmEzgJ5jE="],["1f1e100857e49a6abdcb30fa.bin",19696230,"JXLobMhddcTCdiffKQiyc/RMo1R8jzXpFwWkiNaCIfQ="],["c039155069bf10c97b47c821.bin",19791069,"Gz0c9OwJKkSLf2n7Ls32rwG2izZzxsJ33zDiiqNMglg="],["69bb3dd8ea7085a3edc2a6da.bin",19866785,"CZjqeuYbbfi+Rh1uDhYHmzxJgZyrl1+9Sisy2Yt4EpA="],["9d2091d6948a656caa04e852.bin",19929944,"MgjIqTLv1K9p4p7iJKX98Df7n/P3gmUI72Kscc50JcE="],["64a365aee30d64dbc8402a65.bin",20013303,"sdchC/cLVE12dBaPVJtts6ZhHdgIVfnbTGCmO9Y0muE="],["8f4eec9ae816f8e942b26be1.bin",19911871,"BU8PAX+A8JTlgjVTd6ibxeWdCBGj2fTHDDDCP/cwiM8="],["c9e1c5646e69e62949693f7e.bin",19388102,"JVUrY9OJTqcBTTOLodSAJGERTjmD20t6LoXd29v78PI="],["cbfbf56d8d26593c1a5362dd.bin",18450502,"evMMKbYtz893krEn46z0mN5I0H7VTYzYEPpGOb3nRbI="],["c8361d6df5144c6f9dcfbdf4.bin",17472513,"QxA7T1KeAAnEmRLTx551Ta2M1xlU4PsJMnrgj4O+qMk="],["522fc53c8f17f51f8d185434.bin",16728994,"WNQIvTAz2v2K/TQA0nqZSRBK/Zt2KJVYGPCTt3dfmms="],["6464af847cdceaa334e41c21.bin",16158680,"L+DB1A9p6IAZyp3V7rOBuUJtHmSVI1MbCP5CaIiMFF0="],["9fb8eb5e94418d6f0c98222a.bin",15673257,"48x5eMDLoXl5f0bV+tOm46qChbWeRy+rEznYYMcfSHg="],["1254d87b7536a6b80913a570.bin",15246662,"9D4VaQxyxQ2PaUSs4QHSi4LTAaFqFoMBpP7HQgTlUZk="]],"a0ad0aa22e22a04e.bin":[["4826568755534a961044a494.bin",13820033,"dJzq/Yjd51JA0Jj5a2V7lyeOVcC+pVJawvuLikm3r/o="],["8b6f583c2ca402ab5f69e627.bin",14885448,"ZZoDr+Llvd+EWLWac7Ue4XCwvl85lmVfTFt2j3uFcGo="],["5bacadf4a4208eee6249a5f3.bin",15646597,"7XpTef+pLb+68jUn7BdQglONx9yiDw/EH5u9iWfa0Z4="],["6b49494e8dfc31e62605ba73.bin",16346712,"MmkjvUy3lxPUVCsgdNe/VqUfLqlCjalno594JFA3Z40="],["ded3763f5297e4436ad3ed31.bin",16799504,"WYzvX4xC+0/kVGk6PfKwaXaWgCSSXbkrg63TWsZVJlc="],["60797d6707a90e694c5dcc0a.bin",17215102,"yOtMV56/60WiXUI+rJOT2lJ9vmS9C3cer+6yLOOeKG8="],["16a1a83bf662f3d1da94566c.bin",17476054,"eJPe4xXP9A5T5EksIqDkHRr23sphn2bkPNuTZ0oGU88="],["948976fd081aa58b598127e7.bin",17790939,"dN1rkFvRbdZoqmGUC6UK0lwT7D6e2EE4ou074n6ggIg="],["4d1d61f455a8f0ffe4b71cc8.bin",18079470,"yvfc/ndSSP4JeeVUngy8TRu9LCsemqhRR/KU4aHfLaQ="],["948b1d12a487570b06aab07a.bin",18381043,"xd4usar4jkn+TR9IK3eWGDGeFHGowo1zmZpbQc4EJVc="],["463961e2860cc64d68862b00.bin",18605985,"tZiiO5zUbzyVgiFm1vp4xc83T6HzGjK5I64b9XDxPao="],["339368a98c28665bd56a7311.bin",18734340,"b7rwDk/Qys9DanX9ZsCTuAfkxNqujWKfeIw6N0WeZEg="],["3e08941ebfc9ba95518eb224.bin",18839044,"rBKdx32esPH+X0Js9DQVfuRubFu4HH6b6tdE1NhafMs="],["d1092d6d6afdd9e13f25331d.bin",18921145,"s9Ps8L6fJH6R9pmumz8nxKscAADnZ06gbWlSS2OrsT0="],["e3978e1be9872bead49703f0.bin",19014124,"gS2x9usb333kU0hqFykUbm8C8B5fH75Je80WJLjGsAo="],["8785ccfeba788d7a3cc407ba.bin",19103443,"gEhZlg88UJWHbpcp3w5VMFzKi/W+PNECx5am70nC1Y4="],["cf88f0e22a138347e884b63c.bin",19035488,"Onz3mc5/rgv1jkcGjSE7xmfjiErpkfMC9uSj1zBAOlw="],["b45bf4e5e12c8e34ac5e3f60.bin",18553888,"e5nRPqdupOLX+mu1A+WezVVM5GhkzHp2ZMlt3stUvAs="],["fec59b7dac21e50e21b8f761.bin",17600171,"dpl9OCIb63JWZTjGEjU+8jepOrq7gJSuhhyMLVfpB/o="],["0c74166fbe67589ceeb88c04.bin",16588436,"9WVfPO3m3sQTTrF2Xn+N9uZQJdwo0fo9GjoHWOwv7LQ="],["d417abe113afc1350623d923.bin",15781452,"zgrtQI2Fsk2RN697vla6KfxHw/PsRk0bIxO9wRG2P/s="],["23623ece6516a8d8d4a0f611.bin",15099402,"4C4T38Q5l5izuc7WRtsfAConFO+vWWDKD3Ll/Zu2Di8="],["f7cc077fba325f751ab8de9f.bin",14537792,"N7FHgADs8s2U90Tioh81GPYJD/iLvUrggnShtUOM9Eo="],["4acb70fda8e67ca5d137e476.bin",14091737,"eDWtw7ZtymVw9Fn5zuF3lgvPYTi+R8/IccI72wLs0yU="]]};
+const nativeRoot='https://raw.githubusercontent.com/iansimp/sliceview/46139b557a8aa4e458c1292a67122b27b93c0b7a/';
+let hdSession=null;
+function disposeFrames(frames){
+ for(const f of frames||[])f?.packed?.fill(0);
+}
+function stopHD(){
+ const session=hdSession;hdSession=null;
+ if(session){session.control.abort();disposeFrames(session.frames)}
+ if(V?.native)disposeFrames(V.frames);
+ $('native').hidden=true;$('hdprogress').hidden=true;$('resolution').hidden=true;
+}
+function hdPrompt(item){
+ const total=nativeBlocks[item.file].reduce((n,v)=>n+v[1],0);
+ $('native').hidden=false;
+ $('native').textContent='Load full resolution · '+Math.round(total/1e6)+' MB';
+ $('native').title='Load all 672 slices for this study. A desktop browser is recommended.';
+ $('resolution').hidden=false;$('resolution').textContent='Preview';
+ $('hdprogress').hidden=true
+}
+function compact(raw){
+ const packed=new Uint8Array(960000);
+ for(let i=0,j=0;i<640000;i+=2){
+  const a=raw[i],b=raw[i+1];
+  packed[j++]=a;packed[j++]=(a>>8)|(b<<4);packed[j++]=b>>4
+ }
+ raw.fill(0);return {packed}
+}
+function sample(packed,i){
+ const k=i+(i>>1);
+ return (i&1)?(packed[k]>>4)|(packed[k+1]<<4):packed[k]|((packed[k+1]&15)<<8)
+}
+async function getBlock([file,size],signal){
+ for(let attempt=0;attempt<3;attempt++){
+  const controller=new AbortController(),cancel=()=>controller.abort();
+  signal.throwIfAborted();signal.addEventListener('abort',cancel,{once:true});
+  const timer=setTimeout(cancel,120000);
+  try{
+   const res=await fetch(nativeRoot+file,{signal:controller.signal,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'});
+   if(!res.ok)throw Error('Unavailable');
+   const buf=new Uint8Array(await res.arrayBuffer());
+   if(buf.length!==size)throw Error('Incomplete block');
+   return buf
+  }catch(e){
+   if(signal.aborted||attempt===2)throw e;
+   await new Promise(done=>setTimeout(done,900*(attempt+1)))
+  }finally{clearTimeout(timer);signal.removeEventListener('abort',cancel)}
+ }
+}
+async function loadNative(){
+ if(!V||V.native||active<0)return;
+ const item=current[active];
+ if(hdSession){stopHD();hdPrompt(item);$('loadstatus').textContent='';return}
+ const blocks=nativeBlocks[item.file],frames=new Array(672);
+ const session=hdSession={control:new AbortController(),frames};
+ const signal=session.control.signal,progress=$('hdprogress'),button=$('native');
+ button.textContent='Cancel';progress.max=672;progress.value=0;progress.hidden=false;
+ $('loadstatus').textContent='Loading full resolution…';
+ let next=0,done=0;
+ const check=()=>{
+  if(hdSession!==session||signal.aborted||current[active]!==item)throw Error('Stopped');
+  if(ticket&&Date.now()>=visitEnd){endVisit();throw Error('Expired')}
+  if(Date.now()>=expiry){lock('Locked after 10 minutes of inactivity.');throw Error('Expired')}
+ };
+ async function worker(){
+  while(next<blocks.length){
+   check();
+   const j=next++,cipher=await getBlock(blocks[j],signal);
+   check();
+   const expected=unpack64(blocks[j][2]),hash=new Uint8Array(await crypto.subtle.digest('SHA-256',cipher));
+   if(!hash.every((v,k)=>v===expected[k]))throw Error('Unexpected block');
+   check();
+   const key=unpack64(item.key);
+   let bytes;
+   try{
+    bytes=await decrypt(cipher,key);check();
+    const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+    const start=j*28,n=view.getUint32(0,true);
+    if(view.getUint32(4,true)!==0)throw Error('Unsupported encoding');
+    if(n!==28)throw Error('Block sequence');
+    let p=8;
+    for(let z=start;z<start+n;z++){
+     const size=view.getUint32(p,true);p+=4;
+     if(size>bytes.length-p||frames[z])throw Error('Bad frame');
+     frames[z]=compact(decodeSlice(bytes.subarray(p,p+size)));p+=size;done++;
+     if(done%4===0){
+      progress.value=done;$('loadstatus').textContent='Loading · '+Math.floor(done/672*100)+'%';
+      await new Promise(f=>setTimeout(f,0));check()
+     }
+    }
+    if(p!==bytes.length)throw Error('Bad length')
+   }finally{bytes?.fill(0);key.fill(0)}
+  }
+ }
+ try{
+  await Promise.all([worker(),worker()]);check();
+  if(done!==672||frames.includes(undefined))throw Error('Missing images');
+  hdSession=null;
+  V={native:true,frames,dims:[800,800,672],step:[.22,.22,.22],bits:12,signed:0,offset:-1024,slope:1,small:V.small};
+  xyz=[xyz[0]*4+2,xyz[1]*4+2,xyz[2]*4];line=drag=null;mode3=false;
+  windows.forEach(o=>o.key=null);$('slider').max=672;
+  $('detail').textContent='800 × 800 · 672 slices · 0.22 mm · 12-bit';
+  $('resolution').textContent='Full resolution · 2D';
+  $('loadstatus').textContent='';progress.hidden=button.hidden=true;paint()
+ }catch(e){
+  if(hdSession!==session)return;
+  stopHD();hdPrompt(item);
+  $('loadstatus').textContent='Full scan unavailable. Check your connection and retry on a desktop.'
+ }
+}
+
 function clearImage(){
+ stopHD();
  if(V?.small)V.small.fill(0);
  V=mesh=mini=drag=line=null;
  for(const w of windows){w.cv.width=w.a.width=0;w.key=null;w.read.textContent=w.ruler.textContent=''}
@@ -148,7 +289,7 @@ function lock(message=''){
  $('gate').hidden=$('privacy').hidden=false;$('change').hidden=$('switcher').hidden=true;
  $('choices').replaceChildren();$('loadstatus').textContent='';$('retry').hidden=true;
  $('pin').value='';$('pin').type='password';$('reveal').textContent='Show';$('state').textContent=message;
- $('enter').disabled=false;$('pin').disabled=false;$('hint').textContent='Encrypted study previews';
+ $('enter').disabled=false;$('pin').disabled=false;$('hint').textContent='Encrypted studies';
 }
 function keepAlive(){
  if(!current.length)return;if(ticket&&Date.now()>=visitEnd)return endVisit();
@@ -167,7 +308,7 @@ async function select(idx){
   V={frames,dims:[200,200,168],step:[.88,.88,.88],bits:8,offset:-1024,slope:16,small:data};
   $('viewer').hidden=$('meta').hidden=false;
   $('name').textContent=study.label+' · Dental CBCT';$('detail').textContent='Reduced preview · 168 of 672 slices · 0.88 mm sampling';
-  $('loadstatus').textContent='';reset()
+  $('loadstatus').textContent='';hdPrompt(study);reset()
  }catch(e){
   if(token!==seq)return;
   clearImage();$('retry').hidden=false;$('loadstatus').textContent='Could not load the scan. Check your connection.'
@@ -244,9 +385,9 @@ function raster(i){
  if(img.key===key)return img.a;
  let a=img.a,n=a.width=V.dims[u],h=a.height=V.dims[v],g=a.getContext('2d'),im=g.createImageData(n,h),lo=+$('level').value-+$('width').value/2,m=255/+$('width').value,mask=(1<<V.bits)-1,shift=32-V.bits;
  for(let y=0,q=0;y<h;y++){
-  let z=i===0?xyz[2]:h-1-y,raw=V.frames[z].raw,p=i===0?y*n:i===1?xyz[0]:xyz[1]*n,step=i===1?V.dims[0]:1;
+  let z=i===0?xyz[2]:h-1-y,{raw,packed}=V.frames[z],p=i===0?y*n:i===1?xyz[0]:xyz[1]*n,step=i===1?V.dims[0]:1;
   for(let x=0;x<n;x++,p+=step,q+=4){
-   let value=V.signed?(raw[p]<<shift)>>shift:raw[p]&mask,b=(value*V.slope+V.offset-lo)*m;
+   let value=packed?sample(packed,p):V.signed?(raw[p]<<shift)>>shift:raw[p]&mask,b=(value*V.slope+V.offset-lo)*m;
    im.data[q]=im.data[q+1]=im.data[q+2]=b;im.data[q+3]=255
   }
  }
@@ -257,7 +398,7 @@ function draw(){
  windows.forEach((pane,i)=>{
  let {cv,caption,read,ruler,node}=pane,{w,h,left,top,width,height,s}=geometry(i),ratio=Math.min(2,devicePixelRatio||1),[u,v,k]=maps[i],rot=mode3&&i===0;
  cv.width=Math.round(w*ratio);cv.height=Math.round(h*ratio);let ctx=cv.getContext('2d');ctx.scale(ratio,ratio);
- caption.textContent=rot?'3D surface':names[i];read.textContent=rot?'Drag to rotate':(xyz[k]+1)+' / '+V.dims[k];
+ caption.textContent=rot?'3D preview':names[i];read.textContent=rot?'Drag to rotate':(xyz[k]+1)+' / '+V.dims[k];
  node.querySelectorAll('.edge').forEach(e=>e.hidden=rot);ruler.hidden=true;
  cv.style.cursor=rot?'grab':measuring?'crosshair':zoom>1?'move':'crosshair';
  if(rot){three(ctx,w,h);return}
@@ -321,7 +462,7 @@ function zoomBy(n){zoom=clamp(zoom+n,1,4);if(zoom===1)pans=maps.map(()=>[0,0]);p
 function init(){
  getVisit();
  maps.forEach((_,i)=>initPanel(i));new ResizeObserver(paint).observe($('grid'));
- $('access').onsubmit=submit;$('retry').onclick=()=>select(active);$('change').onclick=()=>lock();
+ $('native').onclick=loadNative;$('access').onsubmit=submit;$('retry').onclick=()=>select(active);$('change').onclick=()=>lock();
  $('reveal').onclick=()=>{const p=$('pin');p.type=p.type==='password'?'text':'password';$('reveal').textContent=p.type==='text'?'Hide':'Show'};
  for(let type of ['pointerdown','wheel','keydown'])document.addEventListener(type,keepAlive,{passive:true});
  document.addEventListener('visibilitychange',()=>{if(current.length&&Date.now()>=expiry)lock()});
