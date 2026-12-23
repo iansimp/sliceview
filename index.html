@@ -1,0 +1,340 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-69T2sGC1VXrpLepHdl8l2+1jN5A5DEYtl2esDrupiso='; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Sliceview · Dental CBCT</title>
+<style>
+*{box-sizing:border-box}body{color-scheme:dark;background:#0c1116;color:#f3f6f9;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;--dim:#abbac6;--mint:#89e4d5;--line:#2a343e;--slab:#151e26}button,input,select{font:inherit;color:inherit}button,select{border:1px solid #37434e;background:#202b35;padding:8px 13px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:7px;min-height:37px}button:hover,select:hover{background:#2a3945}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}button.act{background:var(--mint);color:#0c2427;font-weight:600;border-color:transparent}button.act:hover{background:#acf3e6}button.on,button[aria-pressed=true]{color:var(--mint);border-color:#46776f;background:#163634}button.bare{border:0;background:transparent;color:var(--dim)}button.bare:hover{color:white;background:#23303a}button svg,.ico{width:17px;height:17px;flex:none;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}button span{pointer-events:none}small,.minor{color:var(--dim);font-size:13px}p{margin:0}h1,h2{margin:0;font-weight:570;letter-spacing:-.04em;line-height:1.12}header,.tools,.row,footer,.range,.top,.modes{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{padding:14px 22px;border-bottom:1px solid var(--line);background:#101820;gap:18px}.brand{display:flex;align-items:center;font-size:21px;letter-spacing:-.8px;gap:10px;font-weight:600}.brand svg{width:30px;height:30px}.grow{flex:1}.context{border-left:1px solid #3a4651;padding-left:18px}.context b{display:block;font-size:15px;font-weight:550}.context small{display:block}.badge{color:#b2e2d8;display:inline-flex;align-items:center;gap:6px;font-size:13px}.main{max-width:1700px;margin:auto}.tools{background:var(--slab);padding:9px 16px;border-bottom:1px solid var(--line);gap:7px}.tools button{padding:6px 11px}.modes{gap:4px}.tools .scale{font-size:13px;min-width:46px;text-align:center;font-variant-numeric:tabular-nums}.tools .sep{height:24px;border-left:1px solid #374450;margin:0 6px}label{font-size:14px;color:#c4d1dc;display:flex;align-items:center;gap:8px}input[type=range]{accent-color:var(--mint);cursor:ew-resize;min-width:44px;width:100px;height:22px;margin:0}.workspace{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:2px;background:#2c3945;grid-template-rows:repeat(2,clamp(215px,calc((100dvh - 254px)/2),670px))}.panel{background:#020507;position:relative;overflow:hidden;min-width:0;touch-action:none;user-select:none}.panel:first-child{grid-row:span 2}.panel canvas{position:absolute;width:100%;height:100%;inset:0;cursor:crosshair;touch-action:none}.panel .cap,.panel .edge,.panel .readout,.panel .ruler{position:absolute;text-shadow:0 1px 4px black,0 0 6px black;pointer-events:none}.cap{top:12px;left:14px;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px}.cap:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent)}.edge{color:#becbd6;font:13px monospace;inset:50% auto auto 11px;transform:translateY(-50%)}.edge.right{left:auto;right:11px}.edge.up,.edge.down{left:50%;top:10px;transform:translateX(-50%)}.edge.down{top:auto;bottom:10px}.readout{bottom:10px;right:14px;color:#d5e1eb;font:13px ui-monospace,monospace}.ruler{top:12px;right:12px;max-width:55%;background:#0a2123;padding:3px 9px;border-radius:6px;color:var(--mint);font-size:14px}.range{padding:11px 18px;background:var(--slab);border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.range input{flex:1}.range output{min-width:90px;text-align:right;font-size:14px}.range label{color:white}.range button{min-width:38px;padding:6px;font-size:18px}footer{font-size:13px;color:var(--dim);padding:12px 18px;justify-content:space-between}footer strong{font-weight:500;color:#e3c797}
+#home{min-height:76vh;display:grid;place-items:center;padding:32px 16px}.entry{max-width:700px;width:100%}.entry h1{font-size:clamp(30px,4vw,48px);margin:12px 0 18px}.entry p{color:var(--dim);max-width:560px}.over{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.13em;color:var(--mint)}.drop{margin-top:28px;border-radius:17px;border:1px dashed #516b74;display:flex;align-items:center;gap:16px;padding:28px 24px;background:#121e26;flex-wrap:wrap}.drop.hot{border-color:var(--mint);background:#183033}.drop svg{color:var(--mint);width:36px;height:36px}.drop strong{font-weight:520}.drop .row{gap:8px}.entry .minor{margin-top:14px}.entry details{margin-top:20px;font-size:14px;color:var(--dim)}summary{cursor:pointer;color:#d9e7ec}details p{margin-top:9px}.status{color:var(--mint);font-size:14px;margin-top:12px}.status.error{color:#ffb9a9}dialog{background:#18232b;border:1px solid #374651;border-radius:16px;max-width:min(510px,94vw);padding:24px;color:white;box-shadow:0 20px 100px #0007}dialog::backdrop{background:#04090fba}dialog h2{font-size:23px}dialog p{font-size:15px;margin:13px 0;color:#c2d0d9}dialog button{margin-top:8px}progress{width:100%;accent-color:var(--mint)}#studies{display:grid;gap:8px;margin-top:14px}#studies button{justify-content:space-between;text-align:left}#notice{color:#e8ca99;font-size:14px}#home[hidden],[hidden]{display:none!important}.range #threshold{max-width:170px}
+@media(max-width:880px){.hide{display:none}.workspace{grid-template-columns:1.4fr 1fr}.tools{padding:7px}.tools button{padding:6px 9px}header{padding:10px 12px;gap:10px}.context{border:0;padding:0}.tools .sep{display:none}.tools input{width:80px}.brand{font-size:18px}.range{padding:9px;gap:7px}}
+@media(max-width:660px){.workspace{grid-template-columns:1fr 1fr;grid-template-rows:90vw 50vw}.panel:first-child{grid-column:span 2;grid-row:1}.context{order:5;width:100%}.context small{font-size:12px}.tools{gap:4px}.cap{top:5px;left:7px;font-size:12px}.readout{bottom:5px;right:6px;font-size:12px}.edge.up,.edge.down{display:none}.edge{left:4px}.edge.right{right:4px}.drop{padding:16px}.range output{min-width:72px}.range input{min-width:50px}.range label{font-size:13px}.brand svg{width:24px}.brand{gap:5px}.tools .grow{flex:0}.ruler{top:auto!important;bottom:21px;right:3px!important;font-size:12px!important}.tools button{font-size:13px}.badge{font-size:12px}footer{padding:10px}.tools input{width:71px}.range #threshold{max-width:116px}}
+body{min-height:100svh;display:flex;flex-direction:column}
+main.main{flex:1;display:flex;flex-direction:column;width:100%}
+#gate{flex:1;display:grid;place-items:center;padding:32px 20px 52px;background:radial-gradient(ellipse 72% 64% at 50% 37%,#15262f,transparent)}
+.gatebox{max-width:416px;width:100%;text-align:center}
+#sketch{width:150px;color:var(--mint);margin-bottom:18px}
+.gatebox h1{font-size:clamp(30px,5vw,39px);letter-spacing:-.04em;margin-bottom:12px}
+.gatebox p{max-width:360px;color:#b7c6d3;margin:auto;text-wrap:pretty}
+#access{margin:32px 0 0;text-align:left}#access label{font-weight:550;color:#f4f9fc;margin-bottom:8px}
+.box{display:flex;background:#0a1119;border:1px solid #475665;border-radius:10px;padding:5px 6px 5px 14px;align-items:center}
+.box:focus-within{border-color:var(--mint);box-shadow:0 0 0 3px #89e4d512}
+#pin{flex:1;min-width:0;background:transparent;border:none;outline:0;font:16px ui-monospace,monospace;height:40px}
+#pin::placeholder{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#8696a5}
+#enter{margin-top:14px;width:100%;font-size:16px;min-height:48px;border-radius:10px}
+#state{text-align:center;font-size:14px;color:#ffc59f;margin-top:14px}
+.how{font-size:13px;color:var(--dim);margin:18px auto 0;max-width:318px}
+.studybar,#choices{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.studybar{padding:8px 18px;border-bottom:1px solid var(--line);font-size:14px;color:#bfccd9}
+.studybar>span:first-child{margin-right:7px}#choices button{padding:6px 19px}
+#loadstatus{font-size:13px}.badge{font-size:14px}
+.workspace{grid-template-rows:repeat(2,clamp(205px,calc((100dvh - 292px)/2),700px))}
+footer{margin-top:auto}#change{color:var(--mint)}
+@media(max-width:660px){.studybar{padding:8px 10px}.studybar>span:first-child{display:none}#choices button{padding:6px 13px}.workspace{grid-template-rows:90vw 50vw}header{gap:8px}.badge{font-size:12px}#sketch{width:123px}#gate{padding:25px 18px}.tools button{min-height:38px}.brand{font-size:17px}#choices{gap:5px}}
+</style></head><body>
+<header>
+<div class="brand"><svg viewBox="0 0 32 32" fill="none" stroke="#89e4d5" stroke-width="2" stroke-linejoin="round"><path d="M2 10 16 3l14 7-14 7z" fill="#254f50"/><path d="m2 16 14 7 14-7M2 22l14 7 14-7"/></svg>Sliceview</div>
+<div id="meta" class="context" hidden><b id="name"></b><small id="detail"></small></div>
+<div class="grow"></div><div class="badge" id="privacy"><svg class="ico" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>Encrypted access</div>
+<button id="change" hidden>Lock viewer</button>
+</header>
+<main class="main">
+<section id="gate">
+<div class="gatebox">
+<svg id="sketch" viewBox="0 0 176 106" aria-hidden="true" fill="none">
+<defs><linearGradient id="sh" x1="0" x2=".5" y1="0" y2="1"><stop stop-color="#63dccc" stop-opacity=".25"/><stop offset="1" stop-color="#365b72" stop-opacity=".04"/></linearGradient><path id="sheet" d="M28 36 Q22 33 29 30 L80 8 Q87 5 95 8 L147 30 Q154 33 147 36 L95 58 Q88 61 80 58 Z"/></defs>
+<g stroke-linejoin="round" stroke="currentColor"><use href="#sheet" y="36" opacity=".21"/><use href="#sheet" y="27" opacity=".34"/><use href="#sheet" y="18" opacity=".5"/><use href="#sheet" y="9" opacity=".72"/><use href="#sheet" fill="url(#sh)" stroke-width="1.5"/>
+<path d="M58 34 Q88 19 118 34 M68 39 Q88 29 108 39" opacity=".65"/><path opacity=".4" d="M8 55H29 M147 55H168 M88 1V13 M88 90V105"/></g></svg>
+<h1 id="headline">Open shared scans</h1>
+<p id="guide">Enter the access code you received to view the dental CBCT previews.</p>
+<form id="access" autocomplete="off">
+<label id="prompt" for="pin">Access code</label>
+<div class="box"><input type="password" id="pin" placeholder="Paste your code" required autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="100"><button id="reveal" type="button" class="bare">Show</button></div>
+<button id="enter" class="act" type="submit">Open viewer</button>
+<div id="state" role="status" aria-live="polite"></div>
+</form>
+<div id="visit-time" class="how" hidden></div><div class="how">Scans are decrypted in this browser. The viewer locks after 10 minutes of inactivity.</div>
+</div></section>
+<div class="studybar" id="switcher" hidden><span>Study</span><div id="choices" role="group" aria-label="Choose a study"></div><span class="grow"></span><span id="loadstatus" role="status"></span><button id="retry" hidden>Try again</button></div>
+<section id="viewer" hidden>
+<div class="tools">
+<div class="modes"><button id="slices" aria-pressed="true">Slices</button><button id="surface" aria-pressed="false">3D</button></div><div class="sep"></div>
+<button id="cross" aria-label="Toggle crosshairs" title="Crosshairs"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 2v6m0 8v6M2 12h6m8 0h6"/></svg><span class="hide">Crosshairs</span></button>
+<button id="measure" title="Drag a line on a 2D view to estimate distance"><svg viewBox="0 0 24 24"><path d="m3 15 12-12 6 6L9 21zM7 11l3 3m0-6 2 2m1-5 3 3"/></svg>Measure</button>
+<div class="sep"></div><button id="minus" aria-label="Zoom out">−</button><span id="zoom" class="scale">100%</span><button id="plus" aria-label="Zoom in">+</button>
+<div class="grow"></div><label>Level <input id="level" type="range" min="-1024" max="3072" step="1"></label><label>Width <input id="width" type="range" min="40" max="6000" step="1"></label>
+<button id="reset">Reset</button>
+</div>
+<div class="workspace" id="grid"></div>
+<div class="range"><label for="slider" id="lab">Axial slice</label><button id="prev" aria-label="Previous slice">−</button><input id="slider" type="range" min="1"><button id="next" aria-label="Next slice">+</button><output for="slider" id="count"></output><label id="dens" hidden>3D cutoff <input type="range" id="threshold" min="-500" max="2400" step="20" value="480"></label></div>
+</section>
+<footer><span id="hint">Encrypted study previews</span><strong>Reference only · Not validated for diagnosis or treatment planning</strong></footer>
+</main>
+<script>const $=id=>document.getElementById(id),clamp=(v,l,h)=>Math.max(l,Math.min(h,v));
+const unpack64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const envelopes=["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"],counts={"b4e14017f67b8ec9.bin": 9, "fb1c2cac9fd7c3b4.bin": 8, "a0ad0aa22e22a04e.bin": 8};
+const invite={"salt":"cBnhqwbUQSzXh6vVybWHNQ==","box":"NvxfJR3HTPxjpRwXt2ADmX8B2viThxx/66lJUQJGgAnvg9C9hCVbu73gBVZaMnOhCDHR2OKHF/2qzFuVHpigKUgMoG64lLbpDS1cPQ9n27F3tyhaCnvz24/YvgVr4LWMN2yN7oS+OSEvwQDDUt15JHdqFAyTx+345Z+6jTukpl2ljqQmEkZCpC6ldAtuq/xTMFhOMGmyDTXoNWXMQ8XHSTGHA1jObAFYUEJG4AK/Yg4Sw235qspBN/27fd0LPVDXdifZoEePyYQM1Gtz+PYSnFJON8hhjfxBycl5XL4KDo4lnR9cBXvIPKa3mBNBBonR8n7wqqmSxMUV9IecSKWMTqEZDmui8izepVnyGfgZN2R1fjdzvkHIXWJK2mKYBzklRTBsTprPWc99ATXfkh3CPgnlsJPq1VTpe/zgS4dZwnVX8PRRnOx7Q4pg2Di54E9e+igJbv/lST0oIn6YQCWz0gx5en3B24SRDE5SAXEAtfPzZLfnJ242a4u/C8z9bDrn2DfcOvnq8Zu2HPqfQb265JQAtdMdfrmHy7hLbhKKcYVmvAj0rjiaOtm2sz7sKptk5Zm3VNgqiVoin1WR7MsP9iQV/MAYA/fi2SJiNPBMJ0fvoJyKV4BmEjXTuX6qqQuWYnzxVLXl9BapQf0cr5d03jJjUCkj34twpt0Qm3s5UEw6G/yKf/XIR9w0ZEV1TMi1onnXLg7T6HnEoX72"};
+const visitEnd=Date.parse('2026-12-24T10:00:00-08:00');
+let ticket='',visitTimer=0,failures=0,pauseUntil=0;
+function getVisit(){
+ const m=/^#visit=([a-zA-Z0-9_-]{32})$/.exec(location.hash);
+ if(!m)return;
+ ticket=m[1];
+ history.replaceState(null,'',location.pathname);
+ $('headline').textContent='Open shared scans';
+ $('guide').textContent='Enter the four-digit PIN provided separately to open all three dental CBCT previews.';
+ $('prompt').textContent='Appointment PIN';
+ const p=$('pin');p.placeholder='4 digits';p.inputMode='numeric';p.maxLength=4;
+ $('privacy').lastChild.textContent=' Appointment access';
+ if(Date.now()>=visitEnd){endVisit();return}
+ $('visit-time').hidden=false;
+ $('visit-time').textContent='PIN access ends in this viewer on '+new Date(visitEnd).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'})+'.';
+ visitTimer=setTimeout(endVisit,visitEnd-Date.now());
+}
+function endVisit(){
+ clearTimeout(visitTimer);ticket='';lock('This appointment link has expired. Request a new link from the sender.');
+ $('enter').disabled=$('pin').disabled=$('reveal').disabled=true;
+}
+async function openVisit(pin,token){
+ if(!/^[0-9]{4}$/.test(pin)||!/^[a-zA-Z0-9_-]{32}$/.test(token)||Date.now()>=visitEnd)return null;
+ const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(token+':'+pin),'PBKDF2',false,['deriveKey']);
+ const aes=await crypto.subtle.deriveKey({name:'PBKDF2',iterations:600000,hash:'SHA-256',salt:unpack64(invite.salt)},key,{name:'AES-GCM',length:128},false,['decrypt']);
+ const buf=unpack64(invite.box);
+ try{
+  const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.subarray(0,12)},aes,buf.subarray(12));
+  if(Date.now()>=visitEnd)return null;
+  return JSON.parse(new TextDecoder().decode(data))
+ }catch{return null}
+}
+
+async function decrypt(buf,k){
+ const key=await crypto.subtle.importKey('raw',k,{name:'AES-GCM'},false,['decrypt']);
+ return new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.subarray(0,12)},key,buf.subarray(12)))
+}
+async function unlock(input){
+ const hex=input.replace(/[\s-]/g,'');
+ if(!/^[a-f0-9]{32}$/i.test(hex))return null;
+ const key=Uint8Array.from(hex.match(/../g),h=>parseInt(h,16));
+ try{
+  for(const enc of envelopes){
+   let raw;
+   try{raw=await decrypt(unpack64(enc),key)}catch{continue}
+   return JSON.parse(new TextDecoder().decode(raw))
+  }
+ }finally{key.fill(0)}
+ return null
+}
+async function downloadStudy(item,signal){
+ const n=counts[item.file];
+ if(!Number.isInteger(n))throw Error('Missing study.');
+ const parts=await Promise.all(Array.from({length:n},async(_,j)=>{
+  const r=await fetch('./data/'+item.file+'.'+j,{signal,credentials:'omit',referrerPolicy:'no-referrer',redirect:'error'});
+  if(!r.ok)throw Error('Study unavailable.');
+  return await r.arrayBuffer()
+ }));
+ const ciphertext=new Uint8Array(await new Blob(parts).arrayBuffer());
+ const compressed=await decrypt(ciphertext,unpack64(item.key));
+ const stream=new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'));
+ const data=new Uint8Array(await new Response(stream).arrayBuffer());
+ if(data.length!==6720000)throw Error('Unexpected data length.');
+ return data
+}
+let current=[],active=-1,request=null,timeout,seq=0,expiry=0;
+function clearImage(){
+ if(V?.small)V.small.fill(0);
+ V=mesh=mini=drag=line=null;
+ for(const w of windows){w.cv.width=w.a.width=0;w.key=null;w.read.textContent=w.ruler.textContent=''}
+ $('viewer').hidden=$('meta').hidden=true;$('name').textContent=$('detail').textContent=$('hint').textContent='';
+}
+function lock(message=''){
+ ++seq;request?.abort();request=null;clearTimeout(timeout);clearImage();current=[];active=-1;
+ $('gate').hidden=$('privacy').hidden=false;$('change').hidden=$('switcher').hidden=true;
+ $('choices').replaceChildren();$('loadstatus').textContent='';$('retry').hidden=true;
+ $('pin').value='';$('pin').type='password';$('reveal').textContent='Show';$('state').textContent=message;
+ $('enter').disabled=false;$('pin').disabled=false;$('hint').textContent='Encrypted study previews';
+}
+function keepAlive(){
+ if(!current.length)return;if(ticket&&Date.now()>=visitEnd)return endVisit();
+ if(Date.now()>=expiry)return lock('Locked after 10 minutes of inactivity.');
+ expiry=Date.now()+600000;clearTimeout(timeout);timeout=setTimeout(()=>lock('Locked after 10 minutes of inactivity.'),600000)
+}
+async function select(idx){
+ const token=++seq,study=current[idx];if(!study)return;
+ request?.abort();request=new AbortController();active=idx;clearImage();
+ [...$('choices').children].forEach((btn,i)=>btn.setAttribute('aria-pressed',idx===i));
+ $('loadstatus').textContent='Opening study…';$('retry').hidden=true;
+ try{
+  const data=await downloadStudy(study,request.signal);
+  if(token!==seq){data.fill(0);return}
+  const frames=Array.from({length:168},(_,i)=>({raw:data.subarray(i*40000,(i+1)*40000)}));
+  V={frames,dims:[200,200,168],step:[.88,.88,.88],bits:8,offset:-1024,slope:16,small:data};
+  $('viewer').hidden=$('meta').hidden=false;
+  $('name').textContent=study.label+' · Dental CBCT';$('detail').textContent='Reduced preview · 168 of 672 slices · 0.88 mm sampling';
+  $('loadstatus').textContent='';reset()
+ }catch(e){
+  if(token!==seq)return;
+  clearImage();$('retry').hidden=false;$('loadstatus').textContent='Could not load the scan. Check your connection.'
+ }
+}
+async function submit(e){
+ e.preventDefault();if($('enter').disabled)return;
+ if(!globalThis.crypto?.subtle||!globalThis.DecompressionStream){$('state').textContent='Open this HTTPS link in a current browser.';return}
+ const token=++seq;$('enter').disabled=$('pin').disabled=true;
+ try{
+  if(ticket&&Date.now()>=visitEnd){endVisit();return}
+  if(ticket&&Date.now()<pauseUntil){$('state').textContent='Please wait a minute before trying again.';return}
+  let list=ticket?await openVisit($('pin').value.trim(),ticket):await unlock($('pin').value);
+  if(token!==seq)return;
+  if(!list){
+   $('state').textContent=ticket?'PIN not recognized. Check the PIN and invitation link.':'Code not recognized. For a four-digit PIN, use the complete appointment link.';
+   if(ticket&&++failures>=5){failures=0;pauseUntil=Date.now()+60000;$('state').textContent='Please wait a minute before trying again.'}
+   $('pin').value='';return}
+  failures=0;$('pin').value='';$('state').textContent='';current=list;expiry=Date.now()+600000;keepAlive();
+  $('gate').hidden=$('privacy').hidden=true;$('change').hidden=$('switcher').hidden=false;
+  current.forEach((s,i)=>{let b=document.createElement('button');b.textContent=s.label;b.onclick=()=>{if(i!==active)select(i)};$('choices').append(b)});
+  await select(0)
+ }finally{if(token===seq)$('enter').disabled=$('pin').disabled=false}
+}
+let V=null,xyz,zoom,showCross,measuring,line,drag,mode3,yaw,pitch,mesh,mini,pending=0,windows=[],pans;
+const maps=[[0,1,2],[1,2,0],[0,2,1]],colors=['#fdb96c','#d0a2fb','#76deed'],names=['Axial','Sagittal','Coronal'],edges=['RLAP','APSI','RLSI'];
+function surface(){
+ mini??=V.small;
+ let t=(+$('threshold').value+1024)/16,points=[];
+ for(let k=1;k<167;k++)for(let y=1;y<199;y++){
+  let p=k*40000+y*200+1;
+  for(let x=1;x<199;x++,p++){
+   if(mini[p]<t||mini[p-1]>=t&&mini[p+1]>=t&&mini[p-200]>=t&&mini[p+200]>=t&&mini[p-40000]>=t&&mini[p+40000]>=t)continue;
+   points.push(x-99.5,y-99.5,83.5-k)
+  }
+ }
+ return new Float32Array(points)
+}
+function three(ctx,w,h){
+ mesh??=surface();let side=Math.min(600,Math.round(Math.min(w,h)*1.5)),a=document.createElement('canvas');a.width=a.height=side;
+ const g=a.getContext('2d'),im=g.createImageData(side,side),z=new Float32Array(side*side).fill(-999),co=Math.cos(yaw),si=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch),s=side/268*zoom,half=side/2,r=Math.max(1,Math.ceil(.59*s));
+ for(let i=0;i<mesh.length;i+=3){
+  let x=mesh[i],y=mesh[i+1],v=mesh[i+2],u=x*co+y*si,b=x*si-y*co,d=b*cp-v*sp,px=Math.round(u*s+half),py=Math.round((v*cp+b*sp)*s+half);
+  if(px<r||py<r||px>=side-r||py>=side-r)continue;
+  for(let j=-r;j<=r;j++)for(let q=-r;q<=r;q++){let m=(py+j)*side+px+q;z[m]=Math.max(z[m],d-.28*(q*q+j*j)/s)}
+ }
+ const blur=new Float32Array(z.length);
+ for(let pass=0;pass<2;pass++){
+  for(let step of [1,side]){
+   for(let i=step*2;i<z.length-2*step;i++){
+    let v=z[i];if(v===-999){blur[i]=v;continue}
+    let sum=v*4,count=4;
+    for(let j=-2;j<=2;j++){if(!j)continue;let value=z[i+j*step];if(Math.abs(value-v)<4){let weight=4-Math.abs(j);sum+=value*weight;count+=weight}}
+    blur[i]=sum/count
+   }
+   z.set(blur.subarray(2*step,z.length-2*step),2*step)
+  }
+ }
+ for(let i=side+1;i<z.length-side-1;i++){
+  let v=z[i];if(v===-999)continue;
+  let dx=(z[i+1]-z[i-1])*s/2,dy=(z[i+side]-z[i-side])*s/2;
+  let light=(.74+.34*dx+.55*dy)/Math.sqrt(1+dx*dx+dy*dy),f=(.24+.76*Math.max(0,light))*clamp(.77+v*.002,.38,1);
+  im.data.set([255*f,235*f,206*f,255],4*i)
+ }
+ g.putImageData(im,0,0);ctx.drawImage(a,(w-Math.min(w,h))/2,(h-Math.min(w,h))/2,Math.min(w,h),Math.min(w,h));
+ if(!mesh.length){ctx.fillStyle='#eee';ctx.textAlign='center';ctx.fillText('Lower the 3D cutoff',w/2,h/2)}
+}
+function geometry(i){
+ let c=windows[i].cv,w=c.clientWidth,h=c.clientHeight,[u,v]=maps[i],W=V.dims[u]*V.step[u],H=V.dims[v]*V.step[v],s=Math.min(w/W,h/H)*zoom;
+ return {w,h,left:(w-W*s)/2+pans[i][0]*s,top:(h-H*s)/2+pans[i][1]*s,width:W*s,height:H*s,s}
+}
+function raster(i){
+ let [u,v,k]=maps[i],img=windows[i],key=[xyz[k],$('level').value,$('width').value].join(':');
+ if(img.key===key)return img.a;
+ let a=img.a,n=a.width=V.dims[u],h=a.height=V.dims[v],g=a.getContext('2d'),im=g.createImageData(n,h),lo=+$('level').value-+$('width').value/2,m=255/+$('width').value,mask=(1<<V.bits)-1,shift=32-V.bits;
+ for(let y=0,q=0;y<h;y++){
+  let z=i===0?xyz[2]:h-1-y,raw=V.frames[z].raw,p=i===0?y*n:i===1?xyz[0]:xyz[1]*n,step=i===1?V.dims[0]:1;
+  for(let x=0;x<n;x++,p+=step,q+=4){
+   let value=V.signed?(raw[p]<<shift)>>shift:raw[p]&mask,b=(value*V.slope+V.offset-lo)*m;
+   im.data[q]=im.data[q+1]=im.data[q+2]=b;im.data[q+3]=255
+  }
+ }
+ g.putImageData(im,0,0);img.key=key;return a
+}
+function draw(){
+ pending=0;if(!V)return;
+ windows.forEach((pane,i)=>{
+ let {cv,caption,read,ruler,node}=pane,{w,h,left,top,width,height,s}=geometry(i),ratio=Math.min(2,devicePixelRatio||1),[u,v,k]=maps[i],rot=mode3&&i===0;
+ cv.width=Math.round(w*ratio);cv.height=Math.round(h*ratio);let ctx=cv.getContext('2d');ctx.scale(ratio,ratio);
+ caption.textContent=rot?'3D surface':names[i];read.textContent=rot?'Drag to rotate':(xyz[k]+1)+' / '+V.dims[k];
+ node.querySelectorAll('.edge').forEach(e=>e.hidden=rot);ruler.hidden=true;
+ cv.style.cursor=rot?'grab':measuring?'crosshair':zoom>1?'move':'crosshair';
+ if(rot){three(ctx,w,h);return}
+ ctx.drawImage(raster(i),left,top,width,height);
+ let px=left+(xyz[u]+.5)*V.step[u]*s,py=top+((i?V.dims[v]-1-xyz[v]:xyz[v])+.5)*V.step[v]*s;
+ if(showCross){
+  ctx.globalAlpha=.84;ctx.strokeStyle=colors[u];ctx.beginPath();ctx.moveTo(px,0);ctx.lineTo(px,py-6);ctx.moveTo(px,py+6);ctx.lineTo(px,h);ctx.stroke();
+  ctx.strokeStyle=colors[v];ctx.beginPath();ctx.moveTo(0,py);ctx.lineTo(px-6,py);ctx.moveTo(px+6,py);ctx.lineTo(w,py);ctx.stroke();ctx.globalAlpha=1;
+ }
+ if(line&&line.i===i&&line.slice===xyz[k]){
+  let {a,b}=line;ctx.beginPath();ctx.moveTo(left+a[0]*s,top+a[1]*s);ctx.lineTo(left+b[0]*s,top+b[1]*s);ctx.strokeStyle='#88ffcc';ctx.lineWidth=2;ctx.stroke();
+  for(let q of [a,b]){ctx.beginPath();ctx.arc(left+q[0]*s,top+q[1]*s,3,0,Math.PI*2);ctx.fillStyle='#88ffcc';ctx.fill()}
+  ruler.textContent='≈ '+Math.hypot(a[0]-b[0],a[1]-b[1]).toFixed(1)+' mm';ruler.hidden=false
+ }
+ });
+ $('slider').value=xyz[2]+1;$('count').textContent=(xyz[2]+1)+' / '+V.dims[2];$('prev').disabled=xyz[2]===0;$('next').disabled=xyz[2]===V.dims[2]-1;
+ $('zoom').textContent=Math.round(zoom*100)+'%';$('minus').disabled=zoom<=1;$('plus').disabled=zoom>=4;
+ $('dens').hidden=!mode3;
+ for(let [id,on] of Object.entries({cross:showCross,measure:measuring,slices:!mode3,surface:mode3}))$(id).setAttribute('aria-pressed',on);
+ $('hint').textContent=measuring?'Drag across a 2D view to estimate distance.':mode3?'Drag to rotate the simplified surface. Adjust cutoff to change visible structures.':zoom>1?'Drag to pan. Click to locate. Scroll to move through slices.':'Click to locate across views. Scroll over any view to change slices.';
+}
+function paint(){if(!pending)pending=requestAnimationFrame(draw)}
+function reset(){
+ xyz=V.dims.map((n,i)=>Math.floor(n*[.5,.41,.31][i]));zoom=1;pans=maps.map(()=>[0,0]);crossState(true);measuring=mode3=false;line=drag=mesh=null;yaw=-.34;pitch=.09;
+ $('slider').max=V.dims[2];$('width').value=1900;$('level').value=260;$('threshold').value=360;
+ windows.forEach(o=>o.key=null);paint()
+}
+function crossState(b){showCross=b}
+function scrollSlice(i,by){let k=maps[i][2];xyz[k]=clamp(xyz[k]+by,0,V.dims[k]-1);paint()}
+function moveTo(e,i,start){
+ const [u,v,k]=maps[i],{left,top,s,width,height}=geometry(i),r=windows[i].cv.getBoundingClientRect();
+ let a=[clamp(e.clientX-r.left-left,0,width)/s,clamp(e.clientY-r.top-top,0,height)/s];
+ if(measuring){if(start)line={i,slice:xyz[k],a,b:a};else if(line)line.b=a}
+ else{xyz[u]=clamp(Math.floor(a[0]/V.step[u]),0,V.dims[u]-1);let y=clamp(Math.floor(a[1]/V.step[v]),0,V.dims[v]-1);xyz[v]=i?V.dims[v]-1-y:y}
+ paint()
+}
+function initPanel(i){
+ let node=document.createElement('div');node.className='panel';node.style.setProperty('--accent',colors[maps[i][2]]);
+ node.innerHTML='<canvas tabindex="0"></canvas><span class="cap"></span><span class="readout"></span><span class="ruler" hidden></span>';
+ const cv=node.firstElementChild;cv.setAttribute('aria-label',names[i]+' view. Use up and down keys to change slice.');
+ [...edges[i]].forEach((l,k)=>{let tag=document.createElement('span');tag.className='edge '+['','right','up','down'][k];tag.textContent=l;node.append(tag)});
+ $('grid').append(node);
+ windows.push({cv,node,a:document.createElement('canvas'),caption:node.querySelector('.cap'),read:node.querySelector('.readout'),ruler:node.querySelector('.ruler')});
+ cv.onwheel=e=>{if(!V)return;e.preventDefault();if(i||!mode3)scrollSlice(i,Math.sign(e.deltaY));else zoomBy(-Math.sign(e.deltaY)*.25)};
+ cv.onkeydown=e=>{if(!V)return;if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();scrollSlice(i,e.key==='ArrowDown'?1:-1)}};
+ cv.onpointerdown=e=>{
+  if(!V||drag)return;cv.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,y:e.clientY,yaw,pitch,pan:[...pans[i]],rot:!i&&mode3,panning:zoom>1&&!measuring};
+  if(!drag.rot&&!drag.panning)moveTo(e,i,true)
+ };
+ cv.onpointermove=e=>{if(!V)return;
+  if(!drag||drag.id!==e.pointerId||!cv.hasPointerCapture(e.pointerId))return;
+  let x=e.clientX-drag.x,y=e.clientY-drag.y;
+  if(drag.rot){yaw=drag.yaw+x*.012;pitch=clamp(drag.pitch+y*.012,-1.57,1.57);paint()}
+  else if(drag.panning){let {s,width,height}=geometry(i);pans[i]=[clamp(drag.pan[0]+x/s,-.46*width/s,.46*width/s),clamp(drag.pan[1]+y/s,-.46*height/s,.46*height/s)];paint()}
+  else moveTo(e,i,false)
+ };
+ cv.onpointerup=e=>{if(!drag||drag.id!==e.pointerId)return;if(!drag.rot&&(!drag.panning||Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<3))moveTo(e,i,false);drag=null};cv.onpointercancel=cv.onlostpointercapture=()=>drag=null
+}
+function zoomBy(n){zoom=clamp(zoom+n,1,4);if(zoom===1)pans=maps.map(()=>[0,0]);paint()}
+
+function init(){
+ getVisit();
+ maps.forEach((_,i)=>initPanel(i));new ResizeObserver(paint).observe($('grid'));
+ $('access').onsubmit=submit;$('retry').onclick=()=>select(active);$('change').onclick=()=>lock();
+ $('reveal').onclick=()=>{const p=$('pin');p.type=p.type==='password'?'text':'password';$('reveal').textContent=p.type==='text'?'Hide':'Show'};
+ for(let type of ['pointerdown','wheel','keydown'])document.addEventListener(type,keepAlive,{passive:true});
+ document.addEventListener('visibilitychange',()=>{if(current.length&&Date.now()>=expiry)lock()});
+ window.addEventListener('pagehide',()=>{ticket='';lock()});
+ window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+ window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#visit='))location.reload()});
+$('slider').oninput=()=>{xyz[2]=+$('slider').value-1;paint()};$('prev').onclick=()=>scrollSlice(0,-1);$('next').onclick=()=>scrollSlice(0,1);
+ $('level').oninput=$('width').oninput=paint;$('reset').onclick=reset;
+ $('threshold').oninput=()=>{mesh=null;paint()};
+ $('cross').onclick=()=>{crossState(!showCross);paint()};$('measure').onclick=()=>{measuring=!measuring;line=null;paint()};
+ $('plus').onclick=()=>zoomBy(.25);$('minus').onclick=()=>zoomBy(-.25);
+ $('slices').onclick=()=>{mode3=false;paint()};$('surface').onclick=()=>{mode3=true;measuring=false;line=null;paint()};
+ 
+}
+window.addEventListener('DOMContentLoaded',init);
+</script></body></html>
